@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="Crisus">
 <meta property="og:locale" content="nl_NL">
 <meta property="article:published_time" content="2026-11-13T23:30:00+01:00">
-<meta property="article:modified_time" content="2026-11-29T05:25:00+01:00">
+<meta property="article:modified_time" content="2026-11-30T00:01:00+01:00">
 <meta property="og:image" content="https://crisus.nl/og.png?v=9">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -45,7 +45,7 @@
   "image": {"@type": "ImageObject", "url": "https://crisus.nl/og.png", "width": 1200, "height": 630},
   "inLanguage": "nl",
   "datePublished": "2026-11-13T23:30:00+01:00",
-  "dateModified": "2026-11-29T05:25:00+01:00",
+  "dateModified": "2026-11-30T00:01:00+01:00",
   "coverageStartTime": "2026-11-13T23:30:00+01:00",
   "author": {"@type": "Person", "name": "Anne Jan Brouwer", "url": "https://annejan.com/"},
   "publisher": {"@type": "Person", "name": "Anne Jan Brouwer", "url": "https://annejan.com/"},
@@ -99,7 +99,7 @@
 </nav>
 
 <main id="inhoud" class="wrap">
-  <p class="kicker">Geen nieuwe crisus · <time datetime="2026-11-29T05:25:00+01:00">laatst bijgewerkt 29 november, 05:25</time><span id="controle" hidden> · laatste controle <time></time>, <span class="uitslag">niets nieuws</span></span></p>
+  <p class="kicker">Geen nieuwe crisus · <time datetime="2026-11-30T00:01:00+01:00">laatst bijgewerkt 30 november, 00:01</time><span id="controle" hidden> · laatste controle <time></time>, <span class="uitslag">niets nieuws</span></span></p>
   <h1>Geen nieuwe crisus. Wel een oorlog.</h1>
   <p class="lead">Op internet is er op dit moment geen nieuwe crisus. Wel is er een oorlog: Rusland voert die al sinds 2014 tegen Oekra&iuml;ne. Nederland is officieel niet in oorlog. Betrokken is het wel, en op zijn laatst sinds MH17. Daarom staat het crisusniveau op 3.</p>
   <p class="vandaag" id="vandaag" hidden></p>
@@ -155,7 +155,6 @@
     <li><b><a href="#ncentral" title="Naar N-central op de radar">N-central</a></b><span class="pill red">Wordt misbruikt</span><em>nu HF3 installeren · 27 november</em></li>
     <li><b><a href="#wordpress" title="Naar WordPress op de radar">WordPress</a></b><span class="pill red">Wordt misbruikt</span><em>nu updaten naar 7.1.5 · 27 november</em></li>
     <li><b><a href="#roller" title="Naar Apache Roller op de radar">Apache Roller</a></b><span class="pill red">Wordt misbruikt</span><em>nu installeren · 27 november</em></li>
-    <li><b><a href="#screenconnect" title="Naar ScreenConnect op de radar">ScreenConnect</a></b><span class="pill red">Wordt misbruikt</span><em>nu installeren · 18 november</em></li>
     <li><b><a href="#nginx" title="Naar nginx op de radar">nginx</a></b><span class="pill orange">Misbruik gemeld</span><em>nu installeren · 27 november</em></li>
     <li><b><a href="#httpd" title="Naar Apache httpd op de radar">Apache httpd</a></b><span class="pill orange">Misbruik gemeld</span><em>nu installeren · 27 november</em></li>
     <li><b><a href="#strongrandom" title="Naar Strong::Random op de radar">Strong::Random</a></b><span class="pill orange">Nog geen fix</span><em>vervangen · 27 november</em></li>
@@ -203,11 +202,6 @@
       <h3><a href="#roller" title="Vaste link naar Apache Roller op de radar">Apache Roller</a> <time datetime="2026-11-27">27 november</time></h3>
       <p class="stand"><span class="pill red">Wordt misbruikt</span> nu installeren</p>
       <p>In de blogsoftware Apache Roller zit een kritiek lek waarmee een aanvaller zonder in te loggen code uitvoert via XML-RPC: CVE-2026-129448, CVSS 9.8, in alle versies van 4.0.0 tot 6.1.6. &ldquo;This issue is being actively exploited&rdquo;, schreef Apache op 17 november op <a href="https://www.openwall.com/lists/oss-security/2026/11/17/5" title="oss-security: CVE-2026-129448: Apache Roller: Unauthenticated deserialization in the XML-RPC endpoint">oss-security</a>. Sinds 20 november staat het op de <a href="https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog" title="CISA: CISA Adds Four Known Exploited Vulnerabilities to Catalog">KEV-lijst</a>; <a href="https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json" title="CISA: Known Exploited Vulnerabilities Catalog (JSON-feed)">volgens CISA</a> is het hetzelfde lek als CVE-2026-82384, maar voor meer versies. De fix zit sinds 24 september in 6.1.6, meldt de <a href="https://roller.apache.org/security.html" title="Apache Roller: Security">securitypagina</a>. Wie niet meteen kan updaten, zet <code>enabledForExtensions</code> in <code>WEB-INF/web.xml</code> op <code>false</code> of haalt de servlet-mapping <code>/roller-services/xmlrpc</code> weg en herstart Roller. XML-RPC uitzetten in het beheer is niet genoeg. De fix stond al twee maanden klaar, alleen bij het verkeerde versienummer.</p>
-    </li>
-    <li id="screenconnect" class="rood" data-herzien="2026-11-30">
-      <h3><a href="#screenconnect" title="Vaste link naar ScreenConnect op de radar">ScreenConnect</a> <time datetime="2026-11-18">18 november</time></h3>
-      <p class="stand"><span class="pill red">Wordt misbruikt</span> nu installeren</p>
-      <p>Aanvallers misbruiken CVE-2026-84869 in ConnectWise ScreenConnect om bestanden te laten draaien op de pc&rsquo;s van helpdeskmedewerkers bij IT-dienstverleners, <a href="https://www.huntress.com/blog/cve-2026-84869-screenconnect-technician-exploitation" title="Huntress: CVE-2026-84869 in ScreenConnect Exploited to Run Malicious Files on MSP Technician Accounts">schrijft Huntress</a> op 16 november. Op 12 november stond bij &eacute;&eacute;n medewerker binnen zo&rsquo;n negen seconden een vreemd programma voor overname op afstand. Tussen 20 oktober en 16 november kregen 42 ScreenConnect-servers samen 688.000 verzoeken van 29 IP-adressen: &ldquo;Attackers appear to be spraying servers blindly.&rdquo; Het lek heeft een CVSS-score van 9.9 en is gedicht in versie 26.6.5, volgens het <a href="https://www.connectwise.com/company/trust/security-bulletins/2026-09-08-screenconnect-bulletin" title="ConnectWise: 2026-09-08 ScreenConnect Bulletin">bulletin van ConnectWise</a> van 8 september. CISA zette het op 11 september op de <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" title="CISA: Known Exploited Vulnerabilities Catalog">KEV-lijst</a>. Huntress adviseert de ScreenConnect-client van elke medewerker bij te werken, of anders het recht TransferFiles in te trekken. De helpdesk neemt het vanaf hier over.</p>
     </li>
     <li id="nginx" data-herzien="2026-12-07">
       <h3><a href="#nginx" title="Vaste link naar nginx op de radar">nginx</a> <time datetime="2026-11-27">27 november</time></h3>
