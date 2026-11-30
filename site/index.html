@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="Crisus">
 <meta property="og:locale" content="nl_NL">
 <meta property="article:published_time" content="2026-11-13T23:30:00+01:00">
-<meta property="article:modified_time" content="2026-11-30T10:19:00+01:00">
+<meta property="article:modified_time" content="2026-11-30T12:43:00+01:00">
 <meta property="og:image" content="https://crisus.nl/og.png?v=9">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -45,7 +45,7 @@
   "image": {"@type": "ImageObject", "url": "https://crisus.nl/og.png", "width": 1200, "height": 630},
   "inLanguage": "nl",
   "datePublished": "2026-11-13T23:30:00+01:00",
-  "dateModified": "2026-11-30T10:19:00+01:00",
+  "dateModified": "2026-11-30T12:43:00+01:00",
   "coverageStartTime": "2026-11-13T23:30:00+01:00",
   "author": {"@type": "Person", "name": "Anne Jan Brouwer", "url": "https://annejan.com/"},
   "publisher": {"@type": "Person", "name": "Anne Jan Brouwer", "url": "https://annejan.com/"},
@@ -99,7 +99,7 @@
 </nav>
 
 <main id="inhoud" class="wrap">
-  <p class="kicker">Geen nieuwe crisus · <time datetime="2026-11-30T10:19:00+01:00">laatst bijgewerkt 30 november, 10:19</time><span id="controle" hidden> · laatste controle <time></time>, <span class="uitslag">niets nieuws</span></span></p>
+  <p class="kicker">Geen nieuwe crisus · <time datetime="2026-11-30T12:43:00+01:00">laatst bijgewerkt 30 november, 12:43</time><span id="controle" hidden> · laatste controle <time></time>, <span class="uitslag">niets nieuws</span></span></p>
   <h1>Geen nieuwe crisus. Wel een oorlog.</h1>
   <p class="lead">Op internet is er op dit moment geen nieuwe crisus. Wel is er een oorlog: Rusland voert die al sinds 2014 tegen Oekra&iuml;ne. Nederland is officieel niet in oorlog. Betrokken is het wel, en op zijn laatst sinds MH17. Daarom staat het crisusniveau op 3.</p>
   <p class="vandaag" id="vandaag" hidden></p>
@@ -155,6 +155,7 @@
     <li><b><a href="#ncentral" title="Naar N-central op de radar">N-central</a></b><span class="pill red">Wordt misbruikt</span><em>nu HF3 installeren · 27 november</em></li>
     <li><b><a href="#wordpress" title="Naar WordPress op de radar">WordPress</a></b><span class="pill red">Wordt misbruikt</span><em>nu updaten naar 7.1.5 · 27 november</em></li>
     <li><b><a href="#roller" title="Naar Apache Roller op de radar">Apache Roller</a></b><span class="pill red">Wordt misbruikt</span><em>nu installeren · 27 november</em></li>
+    <li><b><a href="#cloud-one" title="Naar Cloud One op de radar">Cloud One</a></b><span class="pill orange">Misbruik gemeld</span><em>onderzoek loopt · 29 november</em></li>
     <li><b><a href="#nginx" title="Naar nginx op de radar">nginx</a></b><span class="pill orange">Misbruik gemeld</span><em>nu installeren · 27 november</em></li>
     <li><b><a href="#httpd" title="Naar Apache httpd op de radar">Apache httpd</a></b><span class="pill orange">Misbruik gemeld</span><em>nu installeren · 27 november</em></li>
     <li><b><a href="#strongrandom" title="Naar Strong::Random op de radar">Strong::Random</a></b><span class="pill orange">Nog geen fix</span><em>vervangen · 27 november</em></li>
@@ -203,6 +204,11 @@
       <h3><a href="#roller" title="Vaste link naar Apache Roller op de radar">Apache Roller</a> <time datetime="2026-11-27">27 november</time></h3>
       <p class="stand"><span class="pill red">Wordt misbruikt</span> nu installeren</p>
       <p>In de blogsoftware Apache Roller zit een kritiek lek waarmee een aanvaller zonder in te loggen code uitvoert via XML-RPC: CVE-2026-129448, CVSS 9.8, in alle versies van 4.0.0 tot 6.1.6. &ldquo;This issue is being actively exploited&rdquo;, schreef Apache op 17 november op <a href="https://www.openwall.com/lists/oss-security/2026/11/17/5" title="oss-security: CVE-2026-129448: Apache Roller: Unauthenticated deserialization in the XML-RPC endpoint">oss-security</a>. Sinds 20 november staat het op de <a href="https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog" title="CISA: CISA Adds Four Known Exploited Vulnerabilities to Catalog">KEV-lijst</a>; <a href="https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json" title="CISA: Known Exploited Vulnerabilities Catalog (JSON-feed)">volgens CISA</a> is het hetzelfde lek als CVE-2026-82384, maar voor meer versies. De fix zit sinds 24 september in 6.1.6, meldt de <a href="https://roller.apache.org/security.html" title="Apache Roller: Security">securitypagina</a>. Wie niet meteen kan updaten, zet <code>enabledForExtensions</code> in <code>WEB-INF/web.xml</code> op <code>false</code> of haalt de servlet-mapping <code>/roller-services/xmlrpc</code> weg en herstart Roller. XML-RPC uitzetten in het beheer is niet genoeg. De fix stond al twee maanden klaar, alleen bij het verkeerde versienummer.</p>
+    </li>
+    <li id="cloud-one" data-herzien="2026-12-09">
+      <h3><a href="#cloud-one" title="Vaste link naar Cloud One op de radar">Cloud One</a> <time datetime="2026-11-29">29 november</time></h3>
+      <p class="stand"><span class="pill orange">Misbruik gemeld</span> onderzoek loopt</p>
+      <p>Aanvallers zijn binnengedrongen in Cloud One, het cloudplatform van de Amerikaanse luchtmacht, zeggen drie ingewijden op 27 november tegen <a href="https://www.yahoo.com/news/us/articles/hackers-breach-us-air-force-142336427.html" title="Reuters via Yahoo News: Hackers breach US Air Force flagship Cloud One computing platform">Reuters</a>. De inbraak is ongeveer een maand geleden ontdekt bij een upgrade. Sindsdien liggen migraties naar het platform stil, krijgen draaiende applicaties geen updates en zijn van sommige gebruikers de beheerrechten ingetrokken. Volgens &eacute;&eacute;n bron kwamen de aanvallers via een softwarelek bij de control plane. Welk lek, wie het deed en of er data is gestolen, kon Reuters niet vaststellen. Cyber Command is erbij gehaald om de schade te bepalen. De luchtmacht zegt niets over &ldquo;the security posture, vulnerabilities or operational status of specific networks and systems&rdquo;. Een anonieme bron noemt het tegen <a href="https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/" title="SecurityWeek (AP): Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted">AP</a> een klein ongemak dat geen missiekritische of geheime systemen raakte; de aanvallers zouden begin 2026 zijn binnengekomen. In 2023 schreef de leiding van Cloud One nog over een &ldquo;100% success rate&rdquo; tegen indringers.</p>
     </li>
     <li id="nginx" data-herzien="2026-12-07">
       <h3><a href="#nginx" title="Vaste link naar nginx op de radar">nginx</a> <time datetime="2026-11-27">27 november</time></h3>
