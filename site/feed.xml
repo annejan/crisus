@@ -6,7 +6,15 @@
   <atom:link href="https://crisus.nl/feed.xml" rel="self" type="application/rss+xml"/>
   <description>De updates van crisus.nl: satire, maar de feiten kloppen.</description>
   <language>nl</language>
-  <lastBuildDate>Thu, 26 Nov 2026 02:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 18:00:00 +0100</lastBuildDate>
+  <item>
+    <title>1 december 18:00 · phpAfterShell: de fix voor Cisco Expressway heeft nu een nummer en een maand.</title>
+    <link>https://crisus.nl/#u-20261201-1800</link>
+    <guid isPermaLink="true">https://crisus.nl/#u-20261201-1800</guid>
+    <pubDate>Tue, 01 Dec 2026 18:00:00 +0100</pubDate>
+    <description><![CDATA[<p><strong>phpAfterShell: de fix voor Cisco Expressway heeft nu een nummer en een maand.</strong> Cisco werkte zijn <a href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe" title="Cisco: Vulnerability in PHP Affecting Cisco Products: November 2026, versie 1.2">advies</a> over CVE-2026-126714 vandaag om 17.11 uur Nederlandse tijd bij naar versie 1.2: &ldquo;Updated advisory status to Final. Added dates for Cisco Expressway fixed releases.&rdquo; Voor de Expressway Series en de Expressway Select Series staat de fix nu in X15.5.23, verwacht in december 2026. In versie 1.1 stond nog X15.6, zonder datum. De rest is niet veranderd: voor Ultra-Reliable Wireless Backhaul en Unified Industrial Wireless Software komt 26.2.1b in december en 27.1.1 in maart 2027, Duo Access Gateway heeft de fix in 3.3.0, en een omweg is er niet. Het advies is nu definitief, dus de lijst van geraakte producten groeit niet meer: het blijft bij deze vier, en de veertien kernproducten blijven niet geraakt. Misbruik is Cisco nog steeds niet bekend. Datums van toekomstige releases zijn volgens Cisco schattingen en kunnen schuiven.</p>
+      <p>De fix heeft een maand. De dag volgt, vermoedelijk in dezelfde maand.</p>]]></description>
+  </item>
   <item>
     <title>26 november 02:00 · Palo Alto bevestigt: na PHP2Shell kwam Fragnesia, op de firewall zelf.</title>
     <link>https://crisus.nl/#u-20261126-0200</link>
