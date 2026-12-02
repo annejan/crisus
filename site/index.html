@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="Crisus">
 <meta property="og:locale" content="nl_NL">
 <meta property="article:published_time" content="2026-11-13T23:30:00+01:00">
-<meta property="article:modified_time" content="2026-12-01T18:00:00+01:00">
+<meta property="article:modified_time" content="2026-12-02T01:14:00+01:00">
 <meta property="og:image" content="https://crisus.nl/og.png?v=9">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -45,7 +45,7 @@
   "image": {"@type": "ImageObject", "url": "https://crisus.nl/og.png", "width": 1200, "height": 630},
   "inLanguage": "nl",
   "datePublished": "2026-11-13T23:30:00+01:00",
-  "dateModified": "2026-12-01T18:00:00+01:00",
+  "dateModified": "2026-12-02T01:14:00+01:00",
   "coverageStartTime": "2026-11-13T23:30:00+01:00",
   "author": {"@type": "Person", "name": "Anne Jan Brouwer", "url": "https://annejan.com/"},
   "publisher": {"@type": "Person", "name": "Anne Jan Brouwer", "url": "https://annejan.com/"},
@@ -100,7 +100,7 @@
 </nav>
 
 <main id="inhoud" class="wrap">
-  <p class="kicker">Geen nieuwe crisus · <time datetime="2026-12-01T18:00:00+01:00">laatst bijgewerkt 1 december, 18:00</time><span id="controle" hidden> · laatste controle <time></time>, <span class="uitslag">niets nieuws</span></span></p>
+  <p class="kicker">Geen nieuwe crisus · <time datetime="2026-12-02T01:14:00+01:00">laatst bijgewerkt 2 december, 01:14</time><span id="controle" hidden> · laatste controle <time></time>, <span class="uitslag">niets nieuws</span></span></p>
   <h1>Geen nieuwe crisus. Wel een oorlog.</h1>
   <p class="lead">Op internet is er op dit moment geen nieuwe crisus. Wel is er een oorlog: Rusland voert die al sinds 2014 tegen Oekra&iuml;ne. Nederland is officieel niet in oorlog. Betrokken is het wel, en op zijn laatst sinds MH17. Daarom staat het crisusniveau op 3.</p>
   <p class="vandaag" id="vandaag" hidden></p>
@@ -165,7 +165,7 @@
     <li><b><a href="#httpd" title="Naar Apache httpd op de radar">Apache httpd</a></b><span class="pill orange">Misbruik gemeld</span><em>nu installeren · 27 november</em></li>
     <li><b><a href="#strongrandom" title="Naar Strong::Random op de radar">Strong::Random</a></b><span class="pill orange">Nog geen fix</span><em>vervangen · 27 november</em></li>
     <li><b><a href="#noisytcp" title="Naar Linux op de radar">Linux</a></b><span class="pill orange">Fix nog niet overal</span><em>27 november</em></li>
-    <li><b><a href="#ruby" title="Naar Ruby op de radar">Ruby</a></b><span class="pill geel">Fix beschikbaar</span><em>nu updaten · 27 november</em></li>
+    <li><b><a href="#usb2shell" title="Naar usb2shell op de radar">usb2shell</a></b><span class="pill geel">Fix beschikbaar</span><em>kernel bijwerken · 30 november</em></li>
     <li><b><a href="#synology" title="Naar Synology op de radar">Synology</a></b><span class="pill geel">Fix beschikbaar</span><em>nu installeren · 27 november</em></li>
     <li><b><a href="#wolterskluwer" title="Naar Wolters Kluwer op de radar">Wolters Kluwer</a></b><span class="pill geel">Datalek</span><em>geclaimd, onderzoek loopt · 30 november</em></li>
     <li><b><a href="#tws" title="Naar Total Waste Solutions op de radar">Total Waste Solutions</a></b><span class="pill geel">Datalek</span><em>let op misbruik · 30 november</em></li>
@@ -240,10 +240,10 @@
       <p class="stand"><span class="pill orange">Fix nog niet overal</span></p>
       <p>NoisyTCP: met een elf jaar oud lek in de TCP-code van de Linux-kernel (CVE-2026-99288) laat een aanvaller zonder in te loggen een server crashen met bewerkte pakketten, <a href="https://www.bleepingcomputer.com/news/linux/new-noisytcp-linux-kernel-flaw-lets-attackers-crash-servers/" title="BleepingComputer: New NoisyTCP vulnerability lets attackers crash Linux servers">meldt BleepingComputer</a>. Code uitvoeren kan er niet mee, zegt <a href="https://access.redhat.com/security/cve/cve-2026-99288" title="Red Hat: CVE-2026-99288">Red Hat</a>, dat het &ldquo;Important&rdquo; noemt en sinds 23 november updates heeft voor RHEL 8, 9 en 10. <a href="https://security-tracker.debian.org/tracker/CVE-2026-99288" title="Debian Security Tracker: CVE-2026-99288">Debian</a> heeft de fix voor trixie (nu 6.12.118-1) en bookworm (nu 6.1.192-3). Bij <a href="https://ubuntu.com/security/CVE-2026-99288" title="Ubuntu Security: CVE-2026-99288">Ubuntu</a> staan 16.04 tot en met 26.10 nog op &ldquo;Vulnerable&rdquo;, met de fix &ldquo;work in progress&rdquo;. Wie wacht, kan volgens Red Hat de netwerkkaart op &eacute;&eacute;n ontvangstwachtrij zetten met RPS en RFS uit, of SYN-cookies uitzetten; dat laatste maakt een SYN-flood weer kansrijker. Een rustige server platleggen kan lang duren, zegt de onderzoeker. Ook geduld is een aanvalstechniek.</p>
     </li>
-    <li id="ruby" data-herzien="2026-12-04">
-      <h3><a href="#ruby" title="Vaste link naar Ruby op de radar">Ruby</a> <time datetime="2026-11-27">27 november</time></h3>
-      <p class="stand"><span class="pill geel">Fix beschikbaar</span> nu updaten</p>
-      <p>Ruby 3.3.14, 3.4.13 en 4.0.10 dichten zeven lekken in Regexp en String, <a href="https://www.ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string/" title="Ruby: Security advisories: multiple vulnerabilities in Regexp and String case conversion">meldt ruby-lang.org</a>. &Eacute;&eacute;n ervan, ruby2&szlig;hell, is een heap buffer overflow bij het omzetten van hoofd- en kleine letters in coderingen zoals ISO-8859-1 en Windows-1252. Ruby noemt het &ldquo;Critical&rdquo; in <a href="https://github.com/ruby/ruby/security/advisories/GHSA-34m4-m9fh-gqp5" title="Ruby: Heap buffer overflow in case conversion of strings">GHSA-34m4-m9fh-gqp5</a>, <a href="https://ubuntu.com/security/CVE-2026-132825" title="Ubuntu: CVE-2026-132825">Ubuntu</a> geeft CVE-2026-132825 een CVSS van 7.4. Rails is standaard geraakt, <a href="https://verialabs.com/ruby2shell/" title="Veria Labs: Ruby2Shell (CVE-2026-132825)">volgens Veria Labs</a>, maar apps met <code>config.api_only = true</code> niet via de middleware, schrijft <a href="https://semgrep.dev/blog/2026/ruby2shell-cve-2026-132825/" title="Semgrep: Ruby2Shell (CVE-2026-132825): Heap Overflow in Ruby">Semgrep</a>, dat op 19 november geen aanvallen kende. <a href="https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-1-released/" title="GitLab: GitLab Critical Patch Release: 19.6.1, 19.5.8, 19.4.10">GitLab</a> heeft de fix in 19.6.1, 19.5.8 en 19.4.10 (plus backports), <a href="https://docs.github.com/en/enterprise-server@3.22/admin/release-notes" title="GitHub Docs: Release notes, GitHub Enterprise Server 3.22">GitHub Enterprise Server 3.22.6</a> een bijgewerkte Ruby. Upstream krijgen Ruby 3.2 en ouder geen fix, maar Ubuntu patchte ruby3.0 en ruby3.2 wel. Een &szlig; in hoofdletters is twee letters. Ruby rekende op &eacute;&eacute;n.</p>
+    <li id="usb2shell" data-herzien="2026-12-10">
+      <h3><a href="#usb2shell" title="Vaste link naar usb2shell op de radar">usb2shell</a> <time datetime="2026-11-30">30 november</time></h3>
+      <p class="stand"><span class="pill geel">Fix beschikbaar</span> kernel bijwerken</p>
+      <p>Een kwaadaardig USB-apparaat kan Linux vanaf versie 6.5 een opdracht als root laten uitvoeren, zonder dat iemand inlogt of iets aanklikt, schrijft <a href="https://usb2shell.com/" title="Drivesec: usb2shell, Root on Linux from a USB Plug-In">Drivesec</a> op 30 november. Het lek (<a href="https://www.cve.org/CVERecord?id=CVE-2026-98232" title="CVE-2026-98232: scsi: core: Validate MODE SENSE lengths in scsi_cdl_enable()">CVE-2026-98232</a>) zit in de SCSI-code die een net aangesloten USB-stick automatisch aftast. Drivesec kreeg zo root op een gewone Debian-kernel; de aanvaller moet wel even bij een USB-poort kunnen. Opgelost in 6.6.158, 6.12.112, 6.18.54, 7.2.8 en 7.3; <a href="https://security-tracker.debian.org/tracker/CVE-2026-98232" title="Debian security tracker: CVE-2026-98232">Debian</a> heeft de fix in trixie sinds 6.12.113. Wie nog niet kan bijwerken, laadt <code>usb-storage</code> en <code>uas</code> niet waar geen USB-opslag nodig is. Op de bekeken Android-kernels lekt het alleen geheugen. Het advies om geen gevonden USB-stick in te pluggen krijgt er een reden bij.</p>
     </li>
     <li id="synology" data-herzien="2026-12-06">
       <h3><a href="#synology" title="Vaste link naar Synology op de radar">Synology</a> <time datetime="2026-11-27">27 november</time></h3>
