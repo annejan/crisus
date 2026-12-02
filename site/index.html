@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="Crisus">
 <meta property="og:locale" content="nl_NL">
 <meta property="article:published_time" content="2026-11-13T23:30:00+01:00">
-<meta property="article:modified_time" content="2026-12-02T11:00:00+01:00">
+<meta property="article:modified_time" content="2026-12-02T20:49:00+01:00">
 <meta property="og:image" content="https://crisus.nl/og.png?v=9">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -45,7 +45,7 @@
   "image": {"@type": "ImageObject", "url": "https://crisus.nl/og.png", "width": 1200, "height": 630},
   "inLanguage": "nl",
   "datePublished": "2026-11-13T23:30:00+01:00",
-  "dateModified": "2026-12-02T11:00:00+01:00",
+  "dateModified": "2026-12-02T20:49:00+01:00",
   "coverageStartTime": "2026-11-13T23:30:00+01:00",
   "author": {"@type": "Person", "name": "Anne Jan Brouwer", "url": "https://annejan.com/"},
   "publisher": {"@type": "Person", "name": "Anne Jan Brouwer", "url": "https://annejan.com/"},
@@ -100,7 +100,7 @@
 </nav>
 
 <main id="inhoud" class="wrap">
-  <p class="kicker">Geen nieuwe crisus · <time datetime="2026-12-02T11:00:00+01:00">laatst bijgewerkt 2 december, 11:00</time><span id="controle" hidden> · laatste controle <time></time>, <span class="uitslag">niets nieuws</span></span></p>
+  <p class="kicker">Geen nieuwe crisus · <time datetime="2026-12-02T20:49:00+01:00">laatst bijgewerkt 2 december, 20:49</time><span id="controle" hidden> · laatste controle <time></time>, <span class="uitslag">niets nieuws</span></span></p>
   <h1>Geen nieuwe crisus. Wel een oorlog.</h1>
   <p class="lead">Op internet is er op dit moment geen nieuwe crisus. Wel is er een oorlog: Rusland voert die al sinds 2014 tegen Oekra&iuml;ne. Nederland is officieel niet in oorlog. Betrokken is het wel, en op zijn laatst sinds MH17. Daarom staat het crisusniveau op 3.</p>
   <p class="vandaag" id="vandaag" hidden></p>
@@ -164,6 +164,7 @@
     <li><b><a href="#cloud-one" title="Naar Cloud One op de radar">Cloud One</a></b><span class="pill orange">Misbruik gemeld</span><em>onderzoek loopt · 29 november</em></li>
     <li><b><a href="#nginx" title="Naar nginx op de radar">nginx</a></b><span class="pill orange">Misbruik gemeld</span><em>nu installeren · 27 november</em></li>
     <li><b><a href="#strongrandom" title="Naar Strong::Random op de radar">Strong::Random</a></b><span class="pill orange">Nog geen fix</span><em>vervangen · 27 november</em></li>
+    <li><b><a href="#conntrack" title="Naar Linux conntrack op de radar">Linux conntrack</a></b><span class="pill orange">Fix nog niet overal</span><em>kernel bijwerken zodra het kan · 30 november</em></li>
     <li><b><a href="#noisytcp" title="Naar Linux op de radar">Linux</a></b><span class="pill orange">Fix nog niet overal</span><em>27 november</em></li>
     <li><b><a href="#usb2shell" title="Naar usb2shell op de radar">usb2shell</a></b><span class="pill geel">Fix beschikbaar</span><em>kernel bijwerken · 30 november</em></li>
     <li><b><a href="#synology" title="Naar Synology op de radar">Synology</a></b><span class="pill geel">Fix beschikbaar</span><em>nu installeren · 27 november</em></li>
@@ -234,6 +235,11 @@
       <h3><a href="#strongrandom" title="Vaste link naar Strong::Random op de radar">Strong::Random</a> <time datetime="2026-11-27">27 november</time></h3>
       <p class="stand"><span class="pill orange">Nog geen fix</span> vervangen</p>
       <p>De Perl-module Strong::Random is minder sterk dan de naam belooft: wie drie opeenvolgende uitkomsten van <code>rand</code> ziet, kan elke volgende voorspellen, meldt CPANSec in <a href="https://lists.security.metacpan.org/cve-announce/msg/45422401/" title="CPANSec: CVE-2026-122093: Strong::Random versions through 0.96 for Perl allow every later rand output to be predicted from three earlier ones">CVE-2026-122093</a> van 25 november. De generator houdt zijn toestand bij in &eacute;&eacute;n getal en de cijfers die hij teruggeeft verraden dat getal, hoe hij ook is geseed. Zo zijn de tokens, wachtwoorden of sleutels te voorspellen die hetzelfde object later aan anderen geeft. De uitkomst is bovendien scheef: <code>rand(256)</code> geeft nooit 1 tot en met 24. Geraakt zijn alle versies tot en met 0.96, de nieuwste op <a href="https://metacpan.org/dist/Strong-Random" title="MetaCPAN: Strong-Random">CPAN</a>; een fix is er niet. CPANSec raadt aan de module te vervangen door Crypt::URandom of Crypt::SysRandom. Het is nog net niet 4.</p>
+    </li>
+    <li id="conntrack" data-herzien="2026-12-12">
+      <h3><a href="#conntrack" title="Vaste link naar Linux conntrack op de radar">Linux conntrack</a> <time datetime="2026-11-30">30 november</time></h3>
+      <p class="stand"><span class="pill orange">Fix nog niet overal</span> kernel bijwerken zodra het kan</p>
+      <p>Bij het weer in elkaar zetten van IPv6-fragmenten slaat de connection tracking van Linux een positie op in &eacute;&eacute;n byte, en die loopt over als de headers langer zijn dan 255 bytes. Conntrack ziet dan een ander pakket dan er afgeleverd wordt: &ldquo;recorded as UDP destination port 53 while its payload is delivered to UDP port 9999&rdquo;, staat in <a href="https://www.cve.org/CVERecord?id=CVE-2026-139281" title="CVE-2026-139281: netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset">CVE-2026-139281</a> van 30 november. Zo komt verkeer langs een firewall die op de verbindingsstatus let, van buitenaf en zonder in te loggen. <a href="https://access.redhat.com/security/cve/cve-2026-139281" title="Red Hat: CVE-2026-139281">Red Hat</a> noemt het &ldquo;Critical&rdquo; (CVSS 9.1); RHEL 6 tot en met 10 heeft nog geen fix, de tussenoplossing is IPv6 uitzetten. Opgelost in 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65 en 7.3.6; bij <a href="https://security-tracker.debian.org/tracker/CVE-2026-139281" title="Debian security tracker: CVE-2026-139281">Debian</a> nog alleen in unstable. Het lek zit er sinds kernel 2.6.15 uit 2006 in. Misbruik is niet gemeld. E&eacute;n byte, en de firewall telt verkeerd.</p>
     </li>
     <li id="noisytcp" data-herzien="2026-12-07">
       <h3><a href="#noisytcp" title="Vaste link naar Linux op de radar">Linux</a> <time datetime="2026-11-27">27 november</time></h3>
