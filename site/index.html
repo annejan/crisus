@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="Crisus">
 <meta property="og:locale" content="nl_NL">
 <meta property="article:published_time" content="2026-11-13T23:30:00+01:00">
-<meta property="article:modified_time" content="2026-12-03T00:21:00+01:00">
+<meta property="article:modified_time" content="2026-12-03T10:13:00+01:00">
 <meta property="og:image" content="https://crisus.nl/og.png?v=9">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -45,7 +45,7 @@
   "image": {"@type": "ImageObject", "url": "https://crisus.nl/og.png", "width": 1200, "height": 630},
   "inLanguage": "nl",
   "datePublished": "2026-11-13T23:30:00+01:00",
-  "dateModified": "2026-12-03T00:21:00+01:00",
+  "dateModified": "2026-12-03T10:13:00+01:00",
   "coverageStartTime": "2026-11-13T23:30:00+01:00",
   "author": {"@type": "Person", "name": "Anne Jan Brouwer", "url": "https://annejan.com/"},
   "publisher": {"@type": "Person", "name": "Anne Jan Brouwer", "url": "https://annejan.com/"},
@@ -100,7 +100,7 @@
 </nav>
 
 <main id="inhoud" class="wrap">
-  <p class="kicker">Geen nieuwe crisus · <time datetime="2026-12-03T00:21:00+01:00">laatst bijgewerkt 3 december, 00:21</time><span id="controle" hidden> · laatste controle <time></time>, <span class="uitslag">niets nieuws</span></span></p>
+  <p class="kicker">Geen nieuwe crisus · <time datetime="2026-12-03T10:13:00+01:00">laatst bijgewerkt 3 december, 10:13</time><span id="controle" hidden> · laatste controle <time></time>, <span class="uitslag">niets nieuws</span></span></p>
   <h1>Geen nieuwe crisus. Wel een oorlog.</h1>
   <p class="lead">Op internet is er op dit moment geen nieuwe crisus. Wel is er een oorlog: Rusland voert die al sinds 2014 tegen Oekra&iuml;ne. Nederland is officieel niet in oorlog. Betrokken is het wel, en op zijn laatst sinds MH17. Daarom staat het crisusniveau op 3.</p>
   <p class="vandaag" id="vandaag" hidden></p>
@@ -166,8 +166,8 @@
     <li><b><a href="#strongrandom" title="Naar Strong::Random op de radar">Strong::Random</a></b><span class="pill orange">Nog geen fix</span><em>vervangen · 27 november</em></li>
     <li><b><a href="#conntrack" title="Naar Linux conntrack op de radar">Linux conntrack</a></b><span class="pill orange">Fix nog niet overal</span><em>kernel bijwerken zodra het kan · 3 december</em></li>
     <li><b><a href="#noisytcp" title="Naar Linux op de radar">Linux</a></b><span class="pill orange">Fix nog niet overal</span><em>27 november</em></li>
+    <li><b><a href="#chrome" title="Naar Chrome op de radar">Chrome</a></b><span class="pill geel">Fix beschikbaar</span><em>browser herstarten · 3 december</em></li>
     <li><b><a href="#usb2shell" title="Naar usb2shell op de radar">usb2shell</a></b><span class="pill geel">Fix beschikbaar</span><em>kernel bijwerken · 30 november</em></li>
-    <li><b><a href="#synology" title="Naar Synology op de radar">Synology</a></b><span class="pill geel">Fix beschikbaar</span><em>nu installeren · 27 november</em></li>
     <li><b><a href="#wolterskluwer" title="Naar Wolters Kluwer op de radar">Wolters Kluwer</a></b><span class="pill geel">Datalek</span><em>geclaimd, onderzoek loopt · 30 november</em></li>
     <li><b><a href="#tws" title="Naar Total Waste Solutions op de radar">Total Waste Solutions</a></b><span class="pill geel">Datalek</span><em>let op misbruik · 30 november</em></li>
     <li><b><a href="#pcloud" title="Naar pCloud Pass op de radar">pCloud Pass</a></b><span class="pill geel">Datalek</span><em>let op phishing · 30 november</em></li>
@@ -246,15 +246,15 @@
       <p class="stand"><span class="pill orange">Fix nog niet overal</span></p>
       <p>NoisyTCP: met een elf jaar oud lek in de TCP-code van de Linux-kernel (CVE-2026-99288) laat een aanvaller zonder in te loggen een server crashen met bewerkte pakketten, <a href="https://www.bleepingcomputer.com/news/linux/new-noisytcp-linux-kernel-flaw-lets-attackers-crash-servers/" title="BleepingComputer: New NoisyTCP vulnerability lets attackers crash Linux servers">meldt BleepingComputer</a>. Code uitvoeren kan er niet mee, zegt <a href="https://access.redhat.com/security/cve/cve-2026-99288" title="Red Hat: CVE-2026-99288">Red Hat</a>, dat het &ldquo;Important&rdquo; noemt en sinds 23 november updates heeft voor RHEL 8, 9 en 10. <a href="https://security-tracker.debian.org/tracker/CVE-2026-99288" title="Debian Security Tracker: CVE-2026-99288">Debian</a> heeft de fix voor trixie (nu 6.12.118-1) en bookworm (nu 6.1.192-3). Bij <a href="https://ubuntu.com/security/CVE-2026-99288" title="Ubuntu Security: CVE-2026-99288">Ubuntu</a> staan 16.04 tot en met 26.10 nog op &ldquo;Vulnerable&rdquo;, met de fix &ldquo;work in progress&rdquo;. Wie wacht, kan volgens Red Hat de netwerkkaart op &eacute;&eacute;n ontvangstwachtrij zetten met RPS en RFS uit, of SYN-cookies uitzetten; dat laatste maakt een SYN-flood weer kansrijker. Een rustige server platleggen kan lang duren, zegt de onderzoeker. Ook geduld is een aanvalstechniek.</p>
     </li>
+    <li id="chrome" data-herzien="2026-12-10">
+      <h3><a href="#chrome" title="Vaste link naar Chrome op de radar">Chrome</a> <time datetime="2026-12-03">3 december</time></h3>
+      <p class="stand"><span class="pill geel">Fix beschikbaar</span> browser herstarten</p>
+      <p>De Chrome-update van 1 december dicht 229 lekken, waarvan 21 kritiek, <a href="https://www.security.nl/posting/963996/Google+waarschuwt+voor+groot+aantal+kritieke+beveiligingslekken+in+Chrome" title="Security.NL: Google waarschuwt voor groot aantal kritieke beveiligingslekken in Chrome">meldt Security.NL</a>. Bij een kritiek lek is een bezoek aan een kwaadaardige site of een besmette advertentie genoeg om code uit te voeren, zonder verdere handeling. Vijf van de kritieke lekken zitten in ANGLE, het onderdeel voor WebGL. De fix is <a href="https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html" title="Chrome Releases: Stable Channel Update for Desktop">Chrome 158.0.8127.107 of .108</a> voor Windows en macOS en 158.0.8127.107 voor Linux. Automatisch updaten kan een paar dagen duren, handmatig controleren kan meteen. Voor Edge was er op 2 december nog geen update. Details houdt Google nog achter en misbruik meldt het niet. Volgens Security.NL waren het er in achttien jaar Chrome maar &eacute;&eacute;n keer meer: 22, in juni. Het record staat nog. Nipt.</p>
+    </li>
     <li id="usb2shell" data-herzien="2026-12-10">
       <h3><a href="#usb2shell" title="Vaste link naar usb2shell op de radar">usb2shell</a> <time datetime="2026-11-30">30 november</time></h3>
       <p class="stand"><span class="pill geel">Fix beschikbaar</span> kernel bijwerken</p>
       <p>Een kwaadaardig USB-apparaat kan Linux vanaf versie 6.5 een opdracht als root laten uitvoeren, zonder dat iemand inlogt of iets aanklikt, schrijft <a href="https://usb2shell.com/" title="Drivesec: usb2shell, Root on Linux from a USB Plug-In">Drivesec</a> op 30 november. Het lek (<a href="https://www.cve.org/CVERecord?id=CVE-2026-98232" title="CVE-2026-98232: scsi: core: Validate MODE SENSE lengths in scsi_cdl_enable()">CVE-2026-98232</a>) zit in de SCSI-code die een net aangesloten USB-stick automatisch aftast. Drivesec kreeg zo root op een gewone Debian-kernel; de aanvaller moet wel even bij een USB-poort kunnen. Opgelost in 6.6.158, 6.12.112, 6.18.54, 7.2.8 en 7.3; <a href="https://security-tracker.debian.org/tracker/CVE-2026-98232" title="Debian security tracker: CVE-2026-98232">Debian</a> heeft de fix in trixie sinds 6.12.113. Wie nog niet kan bijwerken, laadt <code>usb-storage</code> en <code>uas</code> niet waar geen USB-opslag nodig is. Op de bekeken Android-kernels lekt het alleen geheugen. Het advies om geen gevonden USB-stick in te pluggen krijgt er een reden bij.</p>
-    </li>
-    <li id="synology" data-herzien="2026-12-06">
-      <h3><a href="#synology" title="Vaste link naar Synology op de radar">Synology</a> <time datetime="2026-11-27">27 november</time></h3>
-      <p class="stand"><span class="pill geel">Fix beschikbaar</span> nu installeren</p>
-      <p>In de OAuth-API van DSM, het besturingssysteem van de Synology-NAS, zit een lek waarmee een aanvaller zonder in te loggen willekeurige bestanden leest en schrijft: CVE-2026-120382, CVSS 9.8, &ldquo;Critical&rdquo;. Er is nu voor elke geraakte versie een fix, staat in <a href="https://www.synology.com/en-global/security/advisory/Synology_SA_26_21" title="Synology-SA-26:21 DSM, BeeStation OS">Synology-SA-26:21</a>: DSM 7.4.1-90080-2 en 7.3.2-86009-6 sinds 20 november, 7.2.2-72806-11, 7.2.1-69057-14 en 7.1.1-42962-10 sinds 24 november en BeeStation OS 1.5.6-68000 sinds 26 november. Voor 7.2 raadt Synology 7.3.2-86009-6 aan. Wie niet direct kan updaten, zet het pakket OAuth Service uit. Synology meldt geen misbruik. Los daarvan zette CISA op 18 november een ander, ouder lek op de <a href="https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog" title="CISA: CISA Adds Four Known Exploited Vulnerabilities to Catalog">KEV-lijst</a>: CVE-2024-10441, met bekend gebruik door ransomware. De back-up staat op de NAS. Nu de update nog.</p>
     </li>
     <li id="wolterskluwer" data-herzien="2026-12-08">
       <h3><a href="#wolterskluwer" title="Vaste link naar Wolters Kluwer op de radar">Wolters Kluwer</a> <time datetime="2026-11-30">30 november</time></h3>
