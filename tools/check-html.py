@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Check that the tags in an HTML file nest properly. Usage: tools/check-html.py site/index.html"""
+"""Check that the tags in an HTML file nest properly and that no merge conflict markers
+are left in it. Usage: tools/check-html.py site/index.html"""
+import re
 import sys
 from html.parser import HTMLParser
 
@@ -27,8 +29,13 @@ class P(HTMLParser):
 bad = 0
 for f in sys.argv[1:] or ["site/index.html"]:
     p = P()
-    p.feed(open(f, encoding="utf-8").read())
-    if p.errors or p.stack:
+    text = open(f, encoding="utf-8").read()
+    p.feed(text)
+    markers = [n for n, line in enumerate(text.splitlines(), 1) if re.match(r"<{7} |={7}$|>{7} ", line)]
+    if markers:
+        bad = 1
+        print(f, "conflict markers on lines", markers[:5])
+    elif p.errors or p.stack:
         bad = 1
         print(f, "errors", p.errors[:5], "unclosed", p.stack[:5])
     else:
