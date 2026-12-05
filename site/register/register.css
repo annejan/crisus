@@ -1,0 +1,12 @@
+/* crisus.nl: het register */
+.register { overflow-x: auto; border: 1px solid var(--line); background: var(--card); }
+.register table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
+.register caption { caption-side: bottom; padding: 8px 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; text-align: left; }
+.register th, .register td { padding: 8px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: baseline; white-space: nowrap; }
+.register td:nth-child(4) { white-space: normal; min-width: 14em; }
+.register thead th { background: var(--code); color: var(--muted); font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
+.register tbody tr:last-child th, .register tbody tr:last-child td { border-bottom: 0; }
+.register tbody th { font: 400 14px/1.6 ui-monospace, Menlo, Consolas, monospace; color: var(--muted); }
+.register .stand { color: var(--muted); }
+.register .stand.open { color: var(--orange); font-weight: 600; }
+.register .stand.dicht { color: var(--green); }

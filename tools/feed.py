@@ -3,9 +3,12 @@
 Every <li> in <ol class="updates"> (the open list and the older one) becomes an item; each gets a stable
 id="u-YYYYMMDD-HHMM" (added to index.html if missing) for its permalink. The same items go into the
 "liveBlogUpdate" list of the JSON-LD on the front page.
+Every item in "Op de radar" (<ul class="radar kaarten">) becomes a feed item too, without a line in the
+updates list: its guid holds the item's date, so a changed fact (a new date) shows up as new in a reader.
 Usage: python3 -I feed.py   (bump.py runs it too)"""
 import email.utils, html, json, re
 from datetime import datetime
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 d = Path(__file__).resolve().parent.parent / "site"
@@ -84,7 +87,30 @@ json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', t, r
 page.write_text(t, encoding="utf-8")
 
 def x(s): return html.escape(s, quote=False)
-newest = max(e[2] for e in entries)
+
+# The radar: one feed item per item, dated on the day of its last checked fact (the page gives no hour).
+# (guid, permalink or not, link, title, time, body)
+feed = [(f"https://crisus.nl/#{uid}", True, f"https://crisus.nl/#{uid}", title, dt, body) for uid, title, dt, body in entries]
+radar = re.search(r'  <ul class="radar kaarten">\n(.*?)  </ul>\n', t, re.S)
+for item in re.findall(r"    <li\b[^>]*>.*?\n    </li>\n", radar.group(1), re.S) if radar else []:
+    ident = re.search(r'<li\b[^>]*\bid="([^"]+)"', item)
+    head = re.search(r'<h3><a href="#[^"]*"[^>]*>(.*?)</a>\s*<time datetime="(\d{4}-\d\d-\d\d)">([^<]+)</time></h3>', item, re.S)
+    stand = re.search(r'<p class="stand"><span class="pill[^"]*">([^<]+)</span>(.*?)</p>', item, re.S)
+    if not (ident and head and stand):
+        continue   # radar.py names what is missing
+    name = html.unescape(re.sub(r"<[^>]+>", "", head.group(1)))
+    action = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", stand.group(2)))).strip()
+    state = stand.group(1).strip() + (f", {action}" if action else "")
+    dt = datetime.fromisoformat(head.group(2)).replace(tzinfo=ZoneInfo("Europe/Amsterdam"))
+    body = re.sub(r"\s*</li>\s*$", "", item[item.index("</h3>") + 5:]).strip()
+    body = re.sub(r"\n\s+", "\n", body).replace('href="#', 'href="https://crisus.nl/#')
+    feed.append((f"crisus.nl:radar:{ident.group(1)}:{head.group(2)}", False, f"https://crisus.nl/#{ident.group(1)}",
+                 f"{head.group(3)} · Op de radar: {name} ({state})", dt, body))
+feed.sort(key=lambda e: e[4], reverse=True)   # stable: an update and a radar item of one day keep their order
+
+# The feed is as new as the page: the "laatst bijgewerkt" stamp, or the newest item when that is later.
+stamp = re.search(r'<time datetime="([^"]+)">laatst bijgewerkt', t)
+newest = max([e[4] for e in feed] + ([datetime.fromisoformat(stamp.group(1))] if stamp else []))
 out = ['<?xml version="1.0" encoding="UTF-8"?>',
        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">', "<channel>",
        f"  <title>{x(re.search(r'<title>(.*?)</title>', t).group(1))}</title>",
@@ -93,14 +119,14 @@ out = ['<?xml version="1.0" encoding="UTF-8"?>',
        "  <description>De updates van crisus.nl: satire, maar de feiten kloppen.</description>",
        "  <language>nl</language>",
        f"  <lastBuildDate>{email.utils.format_datetime(newest)}</lastBuildDate>"]
-for uid, title, dt, body in entries:
+for guid, permalink, link, title, dt, body in feed:
     out += ["  <item>",
             f"    <title>{x(title)}</title>",
-            f"    <link>https://crisus.nl/#{uid}</link>",
-            f'    <guid isPermaLink="true">https://crisus.nl/#{uid}</guid>',
+            f"    <link>{link}</link>",
+            f'    <guid isPermaLink="{str(permalink).lower()}">{x(guid)}</guid>',
             f"    <pubDate>{email.utils.format_datetime(dt)}</pubDate>",
             f"    <description><![CDATA[{body}]]></description>",
             "  </item>"]
 out += ["</channel>", "</rss>", ""]
 (d / "feed.xml").write_text("\n".join(out), encoding="utf-8")
-print(f"feed.xml: {len(entries)} items, newest {newest.isoformat()}")
+print(f"feed.xml: {len(entries)} updates and {len(feed) - len(entries)} radar items, as of {newest.isoformat()}")

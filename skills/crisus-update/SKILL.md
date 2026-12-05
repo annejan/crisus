@@ -56,6 +56,8 @@ refused, carry on with the next step and say so at the end.
 5. `python3 -I tools/bump.py HH:MM [YYYY-MM-DD]` sets every "last updated" stamp
    (visible, `<time datetime>`, `article:modified_time`, JSON-LD, sitemap) and rebuilds
    `site/feed.xml` and the `liveBlogUpdate` list in the JSON-LD (one line per update).
+   The feed also gets one item per radar item, straight from "Op de radar": a radar
+   change needs no line in the updates list to reach the readers of the feed.
 6. Check the HTML nesting (see `tools/check-html.py`), then publish on the hour:
    `tools/deploy.sh index.html sitemap.xml feed.xml`.
 7. Crisis level or fixed versions changed? `python3 -I tools/og.py --level N --versions "..."`
@@ -201,7 +203,8 @@ they have been to Ukraine three times, each time to Kharkiv.
   freezes the front page as `site/<slug>/index.html` (URLs, JSON-LD coverageEndTime,
   banner, "Crisusniveau bij het afsluiten"). Add the date range of its update ids to
   `ARCHIVES` in `site/crisus.js`, so old `/#u-...` links go on to the archive; add it to the
-  list of earlier crises, the sitemap and `tools/deploy.sh`. PHP2Shell lives at `/php/`.
+  list of earlier crises, the sitemap and `tools/deploy.sh`, and give it a row in the
+  register (`site/register/index.html`: the next `CRISUS-00NN`, newest first, and the count in the caption). PHP2Shell lives at `/php/`.
 - **Clocks:** any element with `data-since="ISO"` counts up and `data-until` counts down
   (crisus.js), with day words per page language (nl, en, uk plurals). The yellow
   "bouwbord" counts the time without a new crisus since the fix of the last one came out

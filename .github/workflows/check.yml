@@ -24,7 +24,7 @@ jobs:
 
       - name: HTML nesting
         run: |
-          for f in site/index.html site/404.html site/over/index.html site/museum/index.html site/php/index.html site/brotli/index.html site/tcp2shell/index.html site/en/index.html site/uk/index.html; do
+          for f in site/index.html site/404.html site/over/index.html site/register/index.html site/museum/index.html site/php/index.html site/brotli/index.html site/tcp2shell/index.html site/en/index.html site/uk/index.html; do
             python3 -I tools/check-html.py "$f"
           done
 
