@@ -176,7 +176,10 @@ written like this, each on its own lines:
   rebuilds the short list above the items. `bump.py` runs it; `tools/radar.py --check`
   only prints its notes.
 - **Date**: the `<time>` is the day of the last checked fact. A new wording does not
-  move it; a changed fact does.
+  move it; a changed fact does. A new item, or one whose fact changed, gets the time of
+  the round in the attribute: `<time datetime="2026-12-05T14:00+01:00">5 december</time>`
+  (the visible text stays the day). That time is the item's `pubDate` in the feed; an
+  item with only a day there stands at 10:00. Never a time later than now.
 - **`data-herzien`**: the day to look again, ten days after the last changed fact unless
   a known date comes sooner. `check.sh` names items whose day has come: check the
   sources, then update, keep (with a new date) or drop the item.

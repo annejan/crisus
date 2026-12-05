@@ -88,20 +88,23 @@ page.write_text(t, encoding="utf-8")
 
 def x(s): return html.escape(s, quote=False)
 
-# The radar: one feed item per item, dated at 10:00 on the day of its last checked fact (the page gives no hour).
+# The radar: one feed item per item, dated at the time in its <time datetime>, or at 10:00 when that holds only a day.
 # (guid, permalink or not, link, title, time, body)
 feed = [(f"https://crisus.nl/#{uid}", True, f"https://crisus.nl/#{uid}", title, dt, body) for uid, title, dt, body in entries]
 radar = re.search(r'  <ul class="radar kaarten">\n(.*?)  </ul>\n', t, re.S)
 for item in re.findall(r"    <li\b[^>]*>.*?\n    </li>\n", radar.group(1), re.S) if radar else []:
     ident = re.search(r'<li\b[^>]*\bid="([^"]+)"', item)
-    head = re.search(r'<h3><a href="#[^"]*"[^>]*>(.*?)</a>\s*<time datetime="(\d{4}-\d\d-\d\d)">([^<]+)</time></h3>', item, re.S)
+    head = re.search(r'<h3><a href="#[^"]*"[^>]*>(.*?)</a>\s*<time datetime="(\d{4}-\d\d-\d\d(?:T\d\d:\d\d[+-]\d\d:\d\d)?)">([^<]+)</time></h3>', item, re.S)
     stand = re.search(r'<p class="stand"><span class="pill[^"]*">([^<]+)</span>(.*?)</p>', item, re.S)
     if not (ident and head and stand):
         continue   # radar.py names what is missing
     name = html.unescape(re.sub(r"<[^>]+>", "", head.group(1)))
     action = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", stand.group(2)))).strip()
     state = stand.group(1).strip() + (f", {action}" if action else "")
-    dt = datetime.fromisoformat(head.group(2)).replace(hour=10, tzinfo=ZoneInfo("Europe/Amsterdam"))
+    if "T" in head.group(2):   # the round wrote the time of the change
+        dt = datetime.fromisoformat(head.group(2))
+    else:                      # only a day: 10:00, as every item had before the times came
+        dt = datetime.fromisoformat(head.group(2)).replace(hour=10, tzinfo=ZoneInfo("Europe/Amsterdam"))
     body = re.sub(r"\s*</li>\s*$", "", item[item.index("</h3>") + 5:]).strip()
     body = re.sub(r"\n\s+", "\n", body).replace('href="#', 'href="https://crisus.nl/#')
     feed.append((f"crisus.nl:radar:{ident.group(1)}:{head.group(2)}", False, f"https://crisus.nl/#{ident.group(1)}",

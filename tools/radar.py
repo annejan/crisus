@@ -56,7 +56,7 @@ for item in items:
         out.append(item)
         continue
     stand = re.search(r'<p class="stand"><span class="pill[^"]*">([^<]+)</span>(.*?)</p>', item, re.S)
-    when = re.search(r'<time datetime="(\d{4}-\d\d-\d\d)">([^<]+)</time>', item)
+    when = re.search(r'<time datetime="(\d{4}-\d\d-\d\d(?:T\d\d:\d\d[+-]\d\d:\d\d)?)">([^<]+)</time>', item)
     review = re.search(r'\bdata-herzien="(\d{4}-\d\d-\d\d)"', head)
     if not stand:
         notes.append(f"{name}: no state line (<p class=\"stand\"><span class=\"pill\">...)")
@@ -68,7 +68,7 @@ for item in items:
         notes.append(f"{name}: state {state!r} is not on the list ({', '.join(STATES)})")
         colour = "geel"
     if not when:
-        notes.append(f"{name}: no date (<time datetime=\"YYYY-MM-DD\"> in the title line)")
+        notes.append(f"{name}: no date (<time datetime=\"YYYY-MM-DD\"> or \"YYYY-MM-DDTHH:MM+01:00\" in the title line)")
     if not review:
         notes.append(f"{name}: no review date (data-herzien=\"YYYY-MM-DD\")")
     elif review.group(1) <= today:
