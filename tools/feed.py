@@ -88,7 +88,7 @@ page.write_text(t, encoding="utf-8")
 
 def x(s): return html.escape(s, quote=False)
 
-# The radar: one feed item per item, dated on the day of its last checked fact (the page gives no hour).
+# The radar: one feed item per item, dated at 10:00 on the day of its last checked fact (the page gives no hour).
 # (guid, permalink or not, link, title, time, body)
 feed = [(f"https://crisus.nl/#{uid}", True, f"https://crisus.nl/#{uid}", title, dt, body) for uid, title, dt, body in entries]
 radar = re.search(r'  <ul class="radar kaarten">\n(.*?)  </ul>\n', t, re.S)
@@ -101,7 +101,7 @@ for item in re.findall(r"    <li\b[^>]*>.*?\n    </li>\n", radar.group(1), re.S)
     name = html.unescape(re.sub(r"<[^>]+>", "", head.group(1)))
     action = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", stand.group(2)))).strip()
     state = stand.group(1).strip() + (f", {action}" if action else "")
-    dt = datetime.fromisoformat(head.group(2)).replace(tzinfo=ZoneInfo("Europe/Amsterdam"))
+    dt = datetime.fromisoformat(head.group(2)).replace(hour=10, tzinfo=ZoneInfo("Europe/Amsterdam"))
     body = re.sub(r"\s*</li>\s*$", "", item[item.index("</h3>") + 5:]).strip()
     body = re.sub(r"\n\s+", "\n", body).replace('href="#', 'href="https://crisus.nl/#')
     feed.append((f"crisus.nl:radar:{ident.group(1)}:{head.group(2)}", False, f"https://crisus.nl/#{ident.group(1)}",
