@@ -6,7 +6,15 @@
   <atom:link href="https://crisus.nl/feed.xml" rel="self" type="application/rss+xml"/>
   <description>De updates van crisus.nl: satire, maar de feiten kloppen.</description>
   <language>nl</language>
-  <lastBuildDate>Mon, 07 Dec 2026 10:53:00 +0100</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 17:52:00 +0100</lastBuildDate>
+  <item>
+    <title>7 december · Op de radar: TeamViewer (Fix beschikbaar, nu installeren)</title>
+    <link>https://crisus.nl/#teamviewer</link>
+    <guid isPermaLink="false">crisus.nl:radar:teamviewer:2026-12-07T17:52+01:00</guid>
+    <pubDate>Mon, 07 Dec 2026 17:52:00 +0100</pubDate>
+    <description><![CDATA[<p class="stand"><span class="pill geel">Fix beschikbaar</span> nu installeren</p>
+<p>Met een keten van lekken in de clients van TeamViewer voert een aanvaller over het netwerk code uit, zonder account en zonder dat de gebruiker iets doet (CVE-2026-125690, CVSS 10.0), schrijft <a href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/" title="TeamViewer: Critical Vulnerability Chain in TeamViewer Clients (TV-2026-1017)">TeamViewer</a>. Het gaat om TeamViewer Remote, Tensor en ONE. De fix zit in 15.84.7 voor Windows, Linux en macOS; ook de mobiele apps en de oude versies 15.64, 14.7 en 13.2 kregen een update. Wie niet meteen kan updaten, stopt TeamViewer tot het zover is. Getroffen toestellen accepteren intussen alleen verbindingen van partners die al eens verbonden waren. Misbruik is volgens TeamViewer niet gezien en de details volgen later. Hulp op afstand was nog nooit zo dichtbij.</p>]]></description>
+  </item>
   <item>
     <title>7 december · Op de radar: GL.iNet (Wordt misbruikt, firmware bijwerken)</title>
     <link>https://crisus.nl/#glinet</link>
@@ -110,14 +118,6 @@
     <pubDate>Mon, 30 Nov 2026 10:00:00 +0100</pubDate>
     <description><![CDATA[<p class="stand"><span class="pill geel">Datalek</span> let op misbruik</p>
 <p>Bij Total Waste Solutions, een it-leverancier van Belgische containerparken, zijn gegevens van meer dan een miljoen inwoners gestolen, ook kopie&euml;n van identiteitskaarten. Het Centrum voor Cybersecurity Belgi&euml; publiceerde op 30 november een lijst met meer dan 150 geraakte gemeenten, <a href="https://www.security.nl/posting/963717/150+Belgische+gemeenten+getroffen+door+datalek+it-leverancier+milieustraten" title="Security.NL: 150 Belgische gemeenten getroffen door datalek it-leverancier milieustraten">meldt Security.NL</a>; de gestolen gegevens worden volgens het CCB online aangeboden. De naam van de leverancier staat bij de <a href="https://www.vvsg.be/nieuwsoverzicht/datalek-total-waste-solutions-vvsg-vraagt-snelle-en-betrouwbare-informatie-voor" title="VVSG: Datalek Total Waste Solutions: VVSG vraagt snelle en betrouwbare informatie voor lokale besturen">VVSG</a>, die gemeenten op 29 november waarschuwde voor onbevestigde lijsten. <a href="https://secutec.com/nl/nieuws/hackersgroep-ghost-hunters-steelt-de-persoonsgegevens-van-12-miljoen-vlamingen-uit-82" title="Secutec: Hackersgroep Ghost Hunters steelt de persoonsgegevens van 1,2 miljoen Vlamingen uit 82 gemeenten">Secutec</a> telde op 25 november 82 Vlaamse gemeenten en alle vijf de provincies, met namen, adressen, geboortedata, rijksregister- en identiteitskaartnummers en IBAN&rsquo;s; de centrale server was volgens Secutec &ldquo;onvoldoende afgeschermd&rdquo;. Het containerpark scheidt glas, papier en plastic. De persoonsgegevens gingen bij het restafval.</p>]]></description>
-  </item>
-  <item>
-    <title>30 november · Op de radar: pCloud Pass (Datalek, let op phishing)</title>
-    <link>https://crisus.nl/#pcloud</link>
-    <guid isPermaLink="false">crisus.nl:radar:pcloud:2026-11-30</guid>
-    <pubDate>Mon, 30 Nov 2026 10:00:00 +0100</pubDate>
-    <description><![CDATA[<p class="stand"><span class="pill geel">Datalek</span> let op phishing</p>
-<p>Bij een cyberaanval op pCloud kregen aanvallers toegang tot de e-mailadressen van een &ldquo;klein aantal&rdquo; gebruikers van de wachtwoordmanager pCloud Pass en probeerden ze in te loggen op kluizen, <a href="https://www.security.nl/posting/963586/Wachtwoordmanager+pCloud+lekt+e-mailadressen+van+gebruikers" title="Security.NL: Wachtwoordmanager pCloud lekt e-mailadressen van gebruikers">meldt Security.NL</a> op 30 november. Wat voor aanval het was, zegt pCloud niet. De Master Passwords zijn niet gestolen, meldt pCloud <a href="https://x.com/pCloudapp/status/2126281409501286519" title="pCloud op X">op X</a>; wat in Pass staat, wordt op het apparaat versleuteld en gaat alleen open met dat wachtwoord. Sommige gebruikers melden dat ook accounts zijn overgenomen, maar dat is niet bevestigd. Tweede wachtwoordmanager in een week. De kluis houdt, de gastenlijst lekt.</p>]]></description>
   </item>
   <item>
     <title>29 november · Op de radar: Cloud One (Misbruik gemeld, onderzoek loopt)</title>
