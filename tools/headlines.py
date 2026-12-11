@@ -15,6 +15,9 @@ FEEDS = {
     "NOS Politiek": ("https://feeds.nos.nl/nosnieuwspolitiek", r"kabinet|jetten|yesilg|van den brink|coalitie|catshuis|buma|belastingplan|heinen|denk\b|vertrouwen|ministerraad|formatie|verkiezingen"),
     "Tweakers": "https://feeds.feedburner.com/tweakers/mixed",
     "NCSC": "https://advisories.ncsc.nl/rss/advisories",
+    # Colleagues in satire (every item): a lead, never a source. Take the facts
+    # from the source their article names.
+    "Ministerie van Cyber": ("https://mincbr.nl/feed.xml", r"."),
     # International security press
     "heise": "https://www.heise.de/security/rss/news-atom.xml",
     "The Register": "https://www.theregister.com/security/headlines.atom",
