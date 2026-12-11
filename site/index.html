@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="Crisus">
 <meta property="og:locale" content="nl_NL">
 <meta property="article:published_time" content="2026-11-13T23:30:00+01:00">
-<meta property="article:modified_time" content="2026-12-11T13:46:00+01:00">
+<meta property="article:modified_time" content="2026-12-11T18:51:00+01:00">
 <meta property="og:image" content="https://crisus.nl/og.png?v=9">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -45,7 +45,7 @@
   "image": {"@type": "ImageObject", "url": "https://crisus.nl/og.png", "width": 1200, "height": 630},
   "inLanguage": "nl",
   "datePublished": "2026-11-13T23:30:00+01:00",
-  "dateModified": "2026-12-11T13:46:00+01:00",
+  "dateModified": "2026-12-11T18:51:00+01:00",
   "coverageStartTime": "2026-11-13T23:30:00+01:00",
   "author": {"@type": "Person", "name": "Anne Jan Brouwer", "url": "https://annejan.com/"},
   "publisher": {"@type": "Person", "name": "Anne Jan Brouwer", "url": "https://annejan.com/"},
@@ -101,7 +101,7 @@
 </nav>
 
 <main id="inhoud" class="wrap">
-  <p class="kicker">Geen nieuwe crisus · <time datetime="2026-12-11T13:46:00+01:00">laatst bijgewerkt 11 december, 13:46</time><span id="controle" hidden> · laatste controle <time></time>, <span class="uitslag">niets nieuws</span></span></p>
+  <p class="kicker">Geen nieuwe crisus · <time datetime="2026-12-11T18:51:00+01:00">laatst bijgewerkt 11 december, 18:51</time><span id="controle" hidden> · laatste controle <time></time>, <span class="uitslag">niets nieuws</span></span></p>
   <h1>Geen nieuwe crisus. Wel een oorlog.</h1>
   <p class="lead">Op internet is er op dit moment geen nieuwe crisus. Wel is er een oorlog: Rusland voert die al sinds 2014 tegen Oekra&iuml;ne. Nederland is officieel niet in oorlog. Betrokken is het wel, en op zijn laatst sinds MH17. Daarom staat het crisusniveau op 3.</p>
   <p class="vandaag" id="vandaag" hidden></p>
@@ -168,11 +168,11 @@
     <li><b><a href="#cloud-one" title="Naar Cloud One op de radar">Cloud One</a></b><span class="pill orange">Misbruik gemeld</span><em>onderzoek loopt · 29 november</em></li>
     <li><b><a href="#strongrandom" title="Naar Strong::Random op de radar">Strong::Random</a></b><span class="pill orange">Nog geen fix</span><em>vervangen · 27 november</em></li>
     <li><b><a href="#conntrack" title="Naar Linux conntrack op de radar">Linux conntrack</a></b><span class="pill orange">Fix nog niet overal</span><em>kernel bijwerken zodra het kan · 3 december</em></li>
+    <li><b><a href="#homeassistant" title="Naar Home Assistant op de radar">Home Assistant</a></b><span class="pill geel">Fix beschikbaar</span><em>nu bijwerken naar 2026.12.2 · 11 december</em></li>
     <li><b><a href="#teamviewer" title="Naar TeamViewer op de radar">TeamViewer</a></b><span class="pill geel">Fix beschikbaar</span><em>nu installeren · 7 december</em></li>
     <li><b><a href="#chrome" title="Naar Chrome op de radar">Chrome</a></b><span class="pill geel">Fix beschikbaar</span><em>browser herstarten · 3 december</em></li>
     <li><b><a href="#usb2shell" title="Naar usb2shell op de radar">usb2shell</a></b><span class="pill geel">Fix beschikbaar</span><em>kernel bijwerken · 30 november</em></li>
     <li><b><a href="#turnitin" title="Naar Turnitin op de radar">Turnitin</a></b><span class="pill geel">Datalek</span><em>wacht op bericht van de instelling · 7 december</em></li>
-    <li><b><a href="#wolterskluwer" title="Naar Wolters Kluwer op de radar">Wolters Kluwer</a></b><span class="pill geel">Datalek</span><em>geclaimd, onderzoek loopt · 30 november</em></li>
     <li><b><a href="#tws" title="Naar Total Waste Solutions op de radar">Total Waste Solutions</a></b><span class="pill geel">Datalek</span><em>let op misbruik · 30 november</em></li>
   </ul>
   <!-- /radarlijst -->
@@ -252,6 +252,11 @@
       <p class="stand"><span class="pill orange">Fix nog niet overal</span> kernel bijwerken zodra het kan</p>
       <p>Bij het weer in elkaar zetten van IPv6-fragmenten slaat de connection tracking van Linux een positie op in &eacute;&eacute;n byte, en die loopt over als de headers langer zijn dan 255 bytes. Conntrack ziet dan een ander pakket dan er afgeleverd wordt: &ldquo;recorded as UDP destination port 53 while its payload is delivered to UDP port 9999&rdquo;, staat in <a href="https://www.cve.org/CVERecord?id=CVE-2026-139281" title="CVE-2026-139281: netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset">CVE-2026-139281</a> van 30 november. Zo komt verkeer langs een firewall die op de verbindingsstatus let, van buitenaf en zonder in te loggen. <a href="https://access.redhat.com/security/cve/cve-2026-139281" title="Red Hat: CVE-2026-139281">Red Hat</a> noemt het &ldquo;Critical&rdquo; (CVSS 9.1); RHEL 6 tot en met 10 heeft nog geen fix, de tussenoplossing is IPv6 uitzetten. Ook OpenShift draait erop. Ubuntu, dat nog moet uitzoeken welke versies geraakt zijn, noemt het &ldquo;medium&rdquo;. Opgelost in 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65 en 7.3.6; bij <a href="https://security-tracker.debian.org/tracker/CVE-2026-139281" title="Debian security tracker: CVE-2026-139281">Debian</a> nog alleen in unstable. Het lek zit er sinds kernel 2.6.15 uit 2006 in. Misbruik is niet gemeld. E&eacute;n byte, en de firewall telt verkeerd.</p>
     </li>
+    <li id="homeassistant" data-herzien="2026-12-21">
+      <h3><a href="#homeassistant" title="Vaste link naar Home Assistant op de radar">Home Assistant</a> <time datetime="2026-12-11T18:51+01:00">11 december</time></h3>
+      <p class="stand"><span class="pill geel">Fix beschikbaar</span> nu bijwerken naar 2026.12.2</p>
+      <p>Trail of Bits maakte op 10 december kritieke lekken bekend in orjson, een veelgebruikte JSON-bibliotheek voor Python: ze &ldquo;can allow arbitrary code execution when serializing untrusted data&rdquo;, schrijft <a href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/" title="Trail of Bits: Unpatched critical vulnerabilities in orjson">Trail of Bits</a>. Geraakt zijn orjson 3.10.6 tot en met 3.13.0, en een gepatchte versie van orjson zelf is er niet. <a href="https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/" title="Home Assistant: Critical security update in Home Assistant 2026.12.2">Home Assistant</a> bracht daarom meteen 2026.12.2 uit, dat orjson vervangt door meteorjson, een fork van Trail of Bits met de fixes. Ook Music Assistant en ESPHome kregen een update. <a href="https://www.nabucasa.com/news/2026-12-10-remote-access-security-update/" title="Nabu Casa: Remote access security update">Nabu Casa</a> zette toegang op afstand via Home Assistant Link uit voor 2026.12.1 en ouder; na de update werkt die weer. &ldquo;There is no evidence the vulnerabilities were exploited in any Home Assistant instance&rdquo;, schrijft Home Assistant. De tip komt van de collega&rsquo;s van het <a href="https://mincbr.nl/nieuws/dg-sec-slim-huis-dom-lek-ministerie-eist-directe-home-assistant-update" title="Ministerie van Cyber: Slim Huis, Dom Lek: Ministerie Eist Directe Home Assistant-Update">Ministerie van Cyber</a>. Het huis is slim. De JSON was het even niet.</p>
+    </li>
     <li id="teamviewer" data-herzien="2026-12-17">
       <h3><a href="#teamviewer" title="Vaste link naar TeamViewer op de radar">TeamViewer</a> <time datetime="2026-12-07T17:52+01:00">7 december</time></h3>
       <p class="stand"><span class="pill geel">Fix beschikbaar</span> nu installeren</p>
@@ -271,11 +276,6 @@
       <h3><a href="#turnitin" title="Vaste link naar Turnitin op de radar">Turnitin</a> <time datetime="2026-12-07T10:53+01:00">7 december</time></h3>
       <p class="stand"><span class="pill geel">Datalek</span> wacht op bericht van de instelling</p>
       <p>Aanvallers zaten van 1 oktober tot 23 november in delen van de systemen van plagiaatsoftware Turnitin, via een lek in de software, <a href="https://www.security.nl/posting/964640/Nederlandse+universiteiten+getroffen+door+datalek+bij+plagiaatsoftware+Turnitin" title="Security.NL: Nederlandse universiteiten getroffen door datalek bij plagiaatsoftware Turnitin">meldt Security.NL</a>. Onder meer Radboud, Leiden, Tilburg, de VU, de UvA, TU Eindhoven, Twente, Hogeschool Rotterdam, De Haagse Hogeschool, Saxion en Windesheim waarschuwen hun studenten en medewerkers. Het gaat om &ldquo;voornamen, achternamen, en e-mailadressen&rdquo;, schrijft de <a href="https://www.ru.nl/over-ons/nieuws/datalek-bij-plagiaatsoftware-turnitin" title="Radboud Universiteit: Datalek bij plagiaatsoftware Turnitin">Radboud Universiteit</a>, die geen aanwijzing heeft dat ingeleverd werk is geraakt. <a href="https://www.hogeschoolrotterdam.nl/hogeschool/nieuws/datalek-bij-turnitin/" title="Hogeschool Rotterdam: Datalek bij Turnitin">Hogeschool Rotterdam</a> noemt daarnaast API-sleutels en titels en plagiaatscores van ingeleverd werk, maar schrijft dat Turnitin dat nog niet heeft bevestigd. Het lek is volgens Turnitin gedicht. Welke gebruikers geraakt zijn, laat Turnitin v&oacute;&oacute;r 14 december weten. SURF co&ouml;rdineert. Turnitin kijkt of uw werk al ergens anders staat. Uw naam staat er nu ook.</p>
-    </li>
-    <li id="wolterskluwer" data-herzien="2026-12-08">
-      <h3><a href="#wolterskluwer" title="Vaste link naar Wolters Kluwer op de radar">Wolters Kluwer</a> <time datetime="2026-11-30">30 november</time></h3>
-      <p class="stand"><span class="pill geel">Datalek</span> geclaimd, onderzoek loopt</p>
-      <p>De ransomwaregroep DireWolf claimt op haar eigen site ongeveer achttien terabyte aan data te hebben gestolen bij het Nederlandse softwarebedrijf Wolters Kluwer, <a href="https://www.security.nl/posting/963636/Ransomwaregroep+claimt+grote+datadiefstal+bij+Wolters+Kluwer" title="Security.NL: Ransomwaregroep claimt grote datadiefstal bij Wolters Kluwer">meldt Security.NL</a> op 30 november. Volgens de claim gaat het om miljoenen accounts van studenten en docenten, 17.000 Git-repositories, facturen en bankgegevens, productiedatabases en personeelsgegevens. Dat is niet bevestigd. Wolters Kluwer meldt op <a href="https://www.wolterskluwer.com/nl/incident-november-2026" title="Wolters Kluwer: incident november 2026">een eigen pagina</a> dat het een cybersecurity-incident onderzoekt, ook welke informatie mogelijk is geraakt, en dat de eigen systemen en die van klanten normaal werken. Wolters Kluwer verkoopt kennis. DireWolf zegt die nu ook te hebben.</p>
     </li>
     <li id="tws" data-herzien="2026-12-08">
       <h3><a href="#tws" title="Vaste link naar Total Waste Solutions op de radar">Total Waste Solutions</a> <time datetime="2026-11-30">30 november</time></h3>
