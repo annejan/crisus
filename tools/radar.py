@@ -28,6 +28,7 @@ STATES = {
     "Fix nog niet overal": "orange",
     "Fix beschikbaar": "geel",
     "Datalek": "geel",
+    "Politieactie": "geel",
     "Opgelost": "green",
     "Terug": "green",
 }

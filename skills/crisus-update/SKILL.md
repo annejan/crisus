@@ -172,7 +172,7 @@ written like this, each on its own lines:
 - **State**, in the pill, one of, most urgent first: `Wordt misbruikt` (on the CISA KEV
   list, or the vendor or a government CERT confirms it), `Misbruik gemeld` ("reportedly",
   or one researcher), `Nog geen fix`, `Fix nog niet overal`, `Fix beschikbaar`, `Datalek`,
-  `Opgelost`, `Terug`. After the pill a short free action: "nu installeren",
+  `Politieactie` (a takedown or arrests, not a bug), `Opgelost`, `Terug`. After the pill a short free action: "nu installeren",
   "van internet halen", "vervangen". Version numbers stay in the text.
 - **Colour follows the state, never the hand.** Do not write `class="rood"` or a pill
   colour: `tools/radar.py` sets them (red is "Wordt misbruikt" and nothing else) and
