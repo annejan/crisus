@@ -6,7 +6,15 @@
   <atom:link href="https://crisus.nl/feed.xml" rel="self" type="application/rss+xml"/>
   <description>De updates van crisus.nl: satire, maar de feiten kloppen.</description>
   <language>nl</language>
-  <lastBuildDate>Wed, 16 Dec 2026 11:40:00 +0100</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 21:00:00 +0100</lastBuildDate>
+  <item>
+    <title>16 december 21:00 · PHP kondigt voor morgen een kritieke beveiligingsrelease aan.</title>
+    <link>https://crisus.nl/#u-20261216-2100</link>
+    <guid isPermaLink="true">https://crisus.nl/#u-20261216-2100</guid>
+    <pubDate>Wed, 16 Dec 2026 21:00:00 +0100</pubDate>
+    <description><![CDATA[<p><strong>PHP kondigt voor morgen een kritieke beveiligingsrelease aan.</strong> Het beveiligingsteam van PHP meldt op de lijst <a href="https://news-web.php.net/php.announce/520" title="php.announce: Upcoming Critical PHP Security Release - 17 December 2026">php.announce</a> (vandaag 19.54 uur Nederlandse tijd) dat er donderdag 17 december tussen 15.00 en 15.30 uur Nederlandse tijd beveiligingsreleases komen. Ze horen bij de gewone vierwekelijkse releasecyclus en verhelpen lekken in &ldquo;all supported PHP versions&rdquo;. De hoogste ernst is CRITICAL, met een kanttekening: &ldquo;The issues rated CRITICAL require either non-default configuration or uncommon setups.&rdquo; Details en versienummers volgen pas bij de releases zelf: &ldquo;Technical details and fixed version numbers will be published alongside the releases.&rdquo; Er is dus nog geen CVE-nummer, geen advies en geen fix, en over misbruik zegt het bericht niets. Het advies van het team: bereid u voor om snel bij te werken zodra de releases er zijn.</p>
+      <p>Een lek met een afspraak in de agenda. Bij PHP2Shell kwam de patch een halfuur te vroeg, dus wees er om half drie.</p>]]></description>
+  </item>
   <item>
     <title>16 december · Op de radar: Microsoft IIS en Exchange (Wordt misbruikt, updaten en herstarten; Exchange: mitigatie aan laten)</title>
     <link>https://crisus.nl/#iis</link>
