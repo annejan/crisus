@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="Crisus">
 <meta property="og:locale" content="nl_NL">
 <meta property="article:published_time" content="2026-11-13T23:30:00+01:00">
-<meta property="article:modified_time" content="2026-12-17T10:15:00+01:00">
+<meta property="article:modified_time" content="2026-12-17T15:25:00+01:00">
 <meta property="og:image" content="https://crisus.nl/og.png?v=9">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -45,13 +45,14 @@
   "image": {"@type": "ImageObject", "url": "https://crisus.nl/og.png", "width": 1200, "height": 630},
   "inLanguage": "nl",
   "datePublished": "2026-11-13T23:30:00+01:00",
-  "dateModified": "2026-12-17T10:15:00+01:00",
+  "dateModified": "2026-12-17T15:25:00+01:00",
   "coverageStartTime": "2026-11-13T23:30:00+01:00",
   "author": {"@type": "Person", "name": "Anne Jan Brouwer", "url": "https://annejan.com/"},
   "publisher": {"@type": "Person", "name": "Anne Jan Brouwer", "url": "https://annejan.com/"},
   "genre": "satire",
   "keywords": ["crisus", "status", "Oekraïne", "business as usual"],
   "liveBlogUpdate": [
+    {"@type": "BlogPosting", "headline": "De PHP-beveiligingsreleases zijn er.", "datePublished": "2026-12-17T15:25:00+01:00", "url": "https://crisus.nl/#u-20261217-1525"},
     {"@type": "BlogPosting", "headline": "PHP kondigt voor morgen een kritieke beveiligingsrelease aan.", "datePublished": "2026-12-16T21:00:00+01:00", "url": "https://crisus.nl/#u-20261216-2100"},
     {"@type": "BlogPosting", "headline": "phpAfterShell: de fix voor Cisco Expressway heeft nu een nummer en een maand.", "datePublished": "2026-12-01T18:00:00+01:00", "url": "https://crisus.nl/#u-20261201-1800"},
     {"@type": "BlogPosting", "headline": "Palo Alto bevestigt: na PHP2Shell kwam Fragnesia, op de firewall zelf.", "datePublished": "2026-11-26T02:00:00+01:00", "url": "https://crisus.nl/#u-20261126-0200"},
@@ -102,7 +103,7 @@
 </nav>
 
 <main id="inhoud" class="wrap">
-  <p class="kicker">Geen nieuwe crisus · <time datetime="2026-12-17T10:15:00+01:00">laatst bijgewerkt 17 december, 10:15</time><span id="controle" hidden> · laatste controle <time></time>, <span class="uitslag">niets nieuws</span></span></p>
+  <p class="kicker">Geen nieuwe crisus · <time datetime="2026-12-17T15:25:00+01:00">laatst bijgewerkt 17 december, 15:25</time><span id="controle" hidden> · laatste controle <time></time>, <span class="uitslag">niets nieuws</span></span></p>
   <h1>Geen nieuwe crisus. Wel een oorlog.</h1>
   <p class="lead">Op internet is er op dit moment geen nieuwe crisus. Wel is er een oorlog: Rusland voert die al sinds 2014 tegen Oekra&iuml;ne. Nederland is officieel niet in oorlog. Betrokken is het wel, en op zijn laatst sinds MH17. Daarom staat het crisusniveau op 3.</p>
   <p class="vandaag" id="vandaag" hidden></p>
@@ -133,6 +134,8 @@
 
   <h2 id="updates">Updates</h2>
   <ol class="updates" aria-labelledby="updates">
+    <li id="u-20261217-1525"><time datetime="2026-12-17T15:25+01:00">17 december 15:25</time>
+      <p><strong>De PHP-beveiligingsreleases zijn er.</strong> <a href="https://www.php.net/archive/2026.php#2026-12-17-1" title="PHP: PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1. Released!">PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 en 8.6.1</a> verhelpen elk vijftien lekken, waarvan vijf kritiek. De details staan <a href="#php" title="Naar PHP op de radar">op de radar</a>.</p></li>
     <li id="u-20261216-2100"><time datetime="2026-12-16T21:00+01:00">16 december 21:00</time>
       <p><strong>PHP kondigt voor morgen een kritieke beveiligingsrelease aan.</strong> Het beveiligingsteam van PHP meldt op de lijst <a href="https://news-web.php.net/php.announce/520" title="php.announce: Upcoming Critical PHP Security Release - 17 December 2026">php.announce</a> (vandaag 19.54 uur Nederlandse tijd) dat er donderdag 17 december tussen 15.00 en 15.30 uur Nederlandse tijd beveiligingsreleases komen. Ze horen bij de gewone vierwekelijkse releasecyclus en verhelpen lekken in &ldquo;all supported PHP versions&rdquo;. De hoogste ernst is CRITICAL, met een kanttekening: &ldquo;The issues rated CRITICAL require either non-default configuration or uncommon setups.&rdquo; Details en versienummers volgen pas bij de releases zelf: &ldquo;Technical details and fixed version numbers will be published alongside the releases.&rdquo; Er is dus nog geen CVE-nummer, geen advies en geen fix, en over misbruik zegt het bericht niets. Het advies van het team: bereid u voor om snel bij te werken zodra de releases er zijn.</p>
       <p>Een lek met een afspraak in de agenda. Bij PHP2Shell kwam de patch een halfuur te vroeg, dus wees er om half drie.</p></li>
@@ -166,11 +169,11 @@
     <li><b><a href="#nep-ncsc" title="Naar Nep-NCSC-site op de radar">Nep-NCSC-site</a></b><span class="pill orange">Misbruik gemeld</span><em>ophangen, niets installeren, zelf de bank bellen · 17 december</em></li>
     <li><b><a href="#serdia" title="Naar SerDia (Deutz) op de radar">SerDia (Deutz)</a></b><span class="pill orange">Misbruik gemeld</span><em>updater blokkeren, wachtwoorden wijzigen · 16 december</em></li>
     <li><b><a href="#clickfix" title="Naar ClickFix op Nederlandse sites op de radar">ClickFix op Nederlandse sites</a></b><span class="pill orange">Misbruik gemeld</span><em>beheerwachtwoorden vervangen, MFA aan · 10 december</em></li>
-    <li><b><a href="#teamcity" title="Naar TeamCity op de radar">TeamCity</a></b><span class="pill orange">Misbruik gemeld</span><em>nu installeren · 7 december</em></li>
     <li><b><a href="#ggd" title="Naar GGD-soa-tests op de radar">GGD-soa-tests</a></b><span class="pill orange">Nog geen fix</span><em>kijk eerst op de site van uw GGD; anders huisarts of online test · 17 december</em></li>
     <li><b><a href="#digid" title="Naar DigiD op de radar">DigiD</a></b><span class="pill orange">Nog geen fix</span><em>later opnieuw proberen · 15 december</em></li>
     <li><b><a href="#dirtywrap" title="Naar Linux kTLS (Dirty Wrap) op de radar">Linux kTLS (Dirty Wrap)</a></b><span class="pill orange">Fix nog niet overal</span><em>kernel bijwerken, tot die tijd de tls-module blokkeren · 17 december</em></li>
     <li><b><a href="#mediatek" title="Naar MediaTek-wifi op de radar">MediaTek-wifi</a></b><span class="pill orange">Fix nog niet overal</span><em>firmware van de fabrikant bijwerken · 16 december</em></li>
+    <li><b><a href="#php" title="Naar PHP op de radar">PHP</a></b><span class="pill geel">Fix beschikbaar</span><em>bijwerken naar 8.2.37, 8.3.38, 8.4.29, 8.5.14 of 8.6.1 · 17 december</em></li>
     <li><b><a href="#homeassistant" title="Naar Home Assistant op de radar">Home Assistant</a></b><span class="pill geel">Fix beschikbaar</span><em>nu bijwerken naar 2026.12.2 · 11 december</em></li>
     <li><b><a href="#chrome" title="Naar Chrome op de radar">Chrome</a></b><span class="pill geel">Fix beschikbaar</span><em>browser herstarten · 17 december</em></li>
     <li><b><a href="#vodafoneziggo" title="Naar VodafoneZiggo op de radar">VodafoneZiggo</a></b><span class="pill geel">Datalek</span><em>let op nepberichten en neptelefoontjes · 17 december</em></li>
@@ -225,11 +228,6 @@
       <p class="stand"><span class="pill orange">Misbruik gemeld</span> beheerwachtwoorden vervangen, MFA aan</p>
       <p>Op Nederlandse websites, vooral van kleine ondernemers, staat een nepcontrole &ldquo;ik ben geen robot&rdquo;. Wie klikt, krijgt ongemerkt een opdracht op het klembord en moet die zelf plakken in Windows+R. Daarna volgt een wachtwoordsteler zoals Vidar, die ook inlogsessies en cryptowallets meeneemt, schrijft <a href="https://www.ftm.nl/artikelen/nepcontroles-op-websites-van-kleine-ondernemers-stelen-wachtwoorden-van-bezoekers" title="Follow the Money: Nepcontroles op websites van kleine ondernemers stelen wachtwoorden van bezoekers">Follow the Money</a>. Via het openbare archief van urlscan.io vond FTM op 9 oktober 89 besmette Nederlandse sites, en dat is een ondergrens. Het NCSC krijgt volgens FTM zo&rsquo;n dertig meldingen per dag en dit jaar al ruim 9.200, over alle ClickFix-varianten samen. De nepcontrole verschijnt alleen op desktops en blijft na wegklikken 90 dagen weg. Aanvallers komen binnen met eerder gestolen beheerwachtwoorden, via accounts bij websitebouwers of via verouderde CMS&rsquo;en, <a href="https://www.security.nl/posting/965073/%27Tientallen+Nederlandse+websites+ge%C3%AFnfecteerd+met+ClickFix-code%27" title="Security.NL: 'Tientallen Nederlandse websites geïnfecteerd met ClickFix-code'">meldt Security.NL</a>. Het NCSC raadt sitebeheerders aan om voor elk beheeraccount MFA en een uniek wachtwoord te gebruiken, ook bij de bouwer en de hoster, alle wachtwoorden na het opschonen te vervangen en te letten op onbekende beheerders en plugins. Wie de opdracht al plakte: log overal uit, vervang wachtwoorden en gebruik de pc niet tot hij schoon is. Bewijs dat u geen robot bent: plak deze opdracht. Een robot zou dat nooit doen.</p>
     </li>
-    <li id="teamcity" data-herzien="2026-12-17">
-      <h3><a href="#teamcity" title="Vaste link naar TeamCity op de radar">TeamCity</a> <time datetime="2026-12-07T10:53+01:00">7 december</time></h3>
-      <p class="stand"><span class="pill orange">Misbruik gemeld</span> nu installeren</p>
-      <p>Met een kritiek lek in TeamCity, de buildserver van JetBrains, doet een aanvaller zonder account zich voor als build agent, als hij de server kan bereiken. Zo onderschept hij builds, komt hij bij geheimen en past hij buildresultaten aan, <a href="https://www.security.nl/posting/964301/Kritiek+TeamCity-lek+laat+aanvaller+software+van+bedrijven+aanpassen" title="Security.NL: Kritiek TeamCity-lek laat aanvaller software van bedrijven aanpassen">meldt Security.NL</a>. De fix voor <a href="https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/" title="JetBrains: CVE-2026-136858">CVE-2026-136858</a> zit in 2026.1.7, 2026.2.3 en 2026.3. Wie niet meteen kan updaten, installeert vanaf versie 2021.2 een security patch plugin, zonder de server te herstarten. JetBrains raadt aan meteen te patchen. Het lek staat niet op de <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" title="CISA: Known Exploited Vulnerabilities Catalog">KEV-lijst</a>, al waarschuwde CISA dit jaar wel voor twee andere TeamCity-lekken. Update 7 december: watchTowr zag op de avond van 3 december de eerste pogingen om CVE-2026-136858 te misbruiken, een dag na de patch, <a href="https://www.security.nl/posting/964449/JetBrains+TeamCity-lek+dag+na+uitkomen+patch+misbruikt+bij+aanvallen" title="Security.NL: JetBrains TeamCity-lek dag na uitkomen patch misbruikt bij aanvallen">meldt Security.NL</a>. Of die pogingen lukten, is niet bekend. Een build agent zei dat hij een build agent was. TeamCity geloofde hem.</p>
-    </li>
     <li id="ggd" data-herzien="2026-12-21">
       <h3><a href="#ggd" title="Vaste link naar GGD-soa-tests op de radar">GGD-soa-tests</a> <time datetime="2026-12-17T10:15+01:00">17 december</time></h3>
       <p class="stand"><span class="pill orange">Nog geen fix</span> kijk eerst op de site van uw GGD; anders huisarts of online test</p>
@@ -249,6 +247,11 @@
       <h3><a href="#mediatek" title="Vaste link naar MediaTek-wifi op de radar">MediaTek-wifi</a> <time datetime="2026-12-16T11:39+01:00">16 december</time></h3>
       <p class="stand"><span class="pill orange">Fix nog niet overal</span> firmware van de fabrikant bijwerken</p>
       <p>Met een fout in de wifi-drivers van MediaTek neemt een aanvaller binnen wifi-bereik een router over, zonder wachtwoord: een buffer overflow bij het weer in elkaar zetten van 802.11-fragmenten (CVE-2026-79062). &ldquo;Successful exploitation can lead to remote code execution with root privileges&rdquo;, schrijft <a href="https://kb.cert.org/vuls/id/171529" title="CERT/CC: VU#171529, MediaTek WiFi AP driver heap buffer overflow in 802.11 fragment reassembly">CERT/CC</a> op 15 december. Het <a href="https://www.mediatek.com/product-security-bulletin/december-2026" title="MediaTek: December 2026 Product Security Bulletin">bulletin van MediaTek</a> noemt het lek &ldquo;High&rdquo; en somt tien chipsets op, van MT7613 tot MT7996. Die zitten in routers van allerlei fabrikanten, <a href="https://www.security.nl/posting/966002/Wifi-routers+met+MediaTek-chip+kwetsbaar+voor+wifi-aanval" title="Security.NL: Wifi-routers met MediaTek-chip kwetsbaar voor wifi-aanval">meldt Security.NL</a>. Fabrikanten kregen de patch volgens MediaTek minstens twee maanden voor het bulletin. Keenetic heeft de fix sinds 5 november in KeeneticOS 5.2; ASUS staat bij CERT/CC als geraakt en TP-Link als onbekend. WPS uitzetten lost het lek niet op, maar haalt volgens CERT/CC wel &eacute;&eacute;n bekende aanvalsroute weg. Misbruik kent MediaTek niet. De aanvaller moet wel in de buurt zijn. Kijk gerust even uit het raam.</p>
+    </li>
+    <li id="php" data-herzien="2026-12-24">
+      <h3><a href="#php" title="Vaste link naar PHP op de radar">PHP</a> <time datetime="2026-12-17T15:25+01:00">17 december</time></h3>
+      <p class="stand"><span class="pill geel">Fix beschikbaar</span> bijwerken naar 8.2.37, 8.3.38, 8.4.29, 8.5.14 of 8.6.1</p>
+      <p>De aangekondigde beveiligingsreleases zijn er: <a href="https://www.php.net/archive/2026.php#2026-12-17-1" title="PHP: PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1. Released!">PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 en 8.6.1</a>, elk met vijftien beveiligingsfixes volgens de <a href="https://www.php.net/ChangeLog-8.php#8.6.1" title="PHP 8 ChangeLog: versie 8.6.1">changelog</a>. In de <a href="https://github.com/php/php-src/security/advisories" title="php-src op GitHub: security advisories">adviezen van PHP</a> heten er vijf &ldquo;critical&rdquo;, drie &ldquo;high&rdquo; en zeven &ldquo;medium&rdquo;. Twee kritieke lekken zitten in de Apache-module (mod_php): bij een interne redirect (CVE-2026-151113) kan een aanvaller zonder in te loggen &ldquo;potentially execute arbitrary code with the worker&rsquo;s privileges&rdquo;, en na een afgebroken ingevoegd script (CVE-2026-150630) raakt geheugen beschadigd. PHP-FPM en PHP-CGI hebben die twee niet. De andere drie: SQL-injectie langs het escapen van strings bij MySQL-verbindingen met de tekenset gb18030 (CVE-2026-151070), commando-injectie langs <code>escapeshellcmd()</code> en het vijfde argument van <code>mail()</code> bij oude multibyte-tekensets (CVE-2026-128988) en geheugencorruptie in de JIT (CVE-2026-150691), die standaard uit staat. Dat past bij wat het beveiligingsteam vooraf zei: &ldquo;The issues rated CRITICAL require either non-default configuration or uncommon setups.&rdquo; Over misbruik zeggen de adviezen niets. De patch kwam dit keer op de afgesproken tijd.</p>
     </li>
     <li id="homeassistant" data-herzien="2026-12-21">
       <h3><a href="#homeassistant" title="Vaste link naar Home Assistant op de radar">Home Assistant</a> <time datetime="2026-12-11T18:51+01:00">11 december</time></h3>

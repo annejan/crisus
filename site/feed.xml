@@ -6,7 +6,22 @@
   <atom:link href="https://crisus.nl/feed.xml" rel="self" type="application/rss+xml"/>
   <description>De updates van crisus.nl: satire, maar de feiten kloppen.</description>
   <language>nl</language>
-  <lastBuildDate>Thu, 17 Dec 2026 10:15:00 +0100</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 15:25:00 +0100</lastBuildDate>
+  <item>
+    <title>17 december 15:25 · De PHP-beveiligingsreleases zijn er.</title>
+    <link>https://crisus.nl/#u-20261217-1525</link>
+    <guid isPermaLink="true">https://crisus.nl/#u-20261217-1525</guid>
+    <pubDate>Thu, 17 Dec 2026 15:25:00 +0100</pubDate>
+    <description><![CDATA[<p><strong>De PHP-beveiligingsreleases zijn er.</strong> <a href="https://www.php.net/archive/2026.php#2026-12-17-1" title="PHP: PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1. Released!">PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 en 8.6.1</a> verhelpen elk vijftien lekken, waarvan vijf kritiek. De details staan <a href="https://crisus.nl/#php" title="Naar PHP op de radar">op de radar</a>.</p>]]></description>
+  </item>
+  <item>
+    <title>17 december · Op de radar: PHP (Fix beschikbaar, bijwerken naar 8.2.37, 8.3.38, 8.4.29, 8.5.14 of 8.6.1)</title>
+    <link>https://crisus.nl/#php</link>
+    <guid isPermaLink="false">crisus.nl:radar:php:2026-12-17T15:25+01:00</guid>
+    <pubDate>Thu, 17 Dec 2026 15:25:00 +0100</pubDate>
+    <description><![CDATA[<p class="stand"><span class="pill geel">Fix beschikbaar</span> bijwerken naar 8.2.37, 8.3.38, 8.4.29, 8.5.14 of 8.6.1</p>
+<p>De aangekondigde beveiligingsreleases zijn er: <a href="https://www.php.net/archive/2026.php#2026-12-17-1" title="PHP: PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1. Released!">PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 en 8.6.1</a>, elk met vijftien beveiligingsfixes volgens de <a href="https://www.php.net/ChangeLog-8.php#8.6.1" title="PHP 8 ChangeLog: versie 8.6.1">changelog</a>. In de <a href="https://github.com/php/php-src/security/advisories" title="php-src op GitHub: security advisories">adviezen van PHP</a> heten er vijf &ldquo;critical&rdquo;, drie &ldquo;high&rdquo; en zeven &ldquo;medium&rdquo;. Twee kritieke lekken zitten in de Apache-module (mod_php): bij een interne redirect (CVE-2026-151113) kan een aanvaller zonder in te loggen &ldquo;potentially execute arbitrary code with the worker&rsquo;s privileges&rdquo;, en na een afgebroken ingevoegd script (CVE-2026-150630) raakt geheugen beschadigd. PHP-FPM en PHP-CGI hebben die twee niet. De andere drie: SQL-injectie langs het escapen van strings bij MySQL-verbindingen met de tekenset gb18030 (CVE-2026-151070), commando-injectie langs <code>escapeshellcmd()</code> en het vijfde argument van <code>mail()</code> bij oude multibyte-tekensets (CVE-2026-128988) en geheugencorruptie in de JIT (CVE-2026-150691), die standaard uit staat. Dat past bij wat het beveiligingsteam vooraf zei: &ldquo;The issues rated CRITICAL require either non-default configuration or uncommon setups.&rdquo; Over misbruik zeggen de adviezen niets. De patch kwam dit keer op de afgesproken tijd.</p>]]></description>
+  </item>
   <item>
     <title>17 december · Op de radar: Microsoft IIS en Exchange (Wordt misbruikt, updaten en herstarten; Exchange: mitigatie aan laten)</title>
     <link>https://crisus.nl/#iis</link>
@@ -158,14 +173,6 @@
     <pubDate>Mon, 07 Dec 2026 10:53:00 +0100</pubDate>
     <description><![CDATA[<p class="stand"><span class="pill red">Wordt misbruikt</span> firmware bijwerken</p>
 <p>Via een lek in GoodCloud, de beheerdienst op afstand van routerfabrikant GL.iNet, zetten aanvallers in november malware op routers en KVM-apparaten: &ldquo;An unauthorized party exploited a vulnerability in the service and installed malware on some of those devices&rdquo;, schrijft <a href="https://www.gl-inet.com/nl-nl/blogs/blog/glinet-security-notice-2026-11-20" title="GL.iNet: Security notice, GoodCloud remote management incident">GL.iNet</a>. Het bedrijf sloot die route op 20 november af en bracht firmware uit die de bekende malware verwijdert, voor 7 KVM- en 28 routermodellen; CVE-nummers zijn aangevraagd. In een <a href="https://www.gl-inet.com/nl-nl/blogs/blog/goodcloud-security-incident-timeline-and-update-2026-12-04" title="GL.iNet: GoodCloud security incident, timeline and update">update van 4 december</a> meldt GL.iNet dat het van 20 tot 21 november zelf verbindingen met routers van klanten legde, &ldquo;including reverse-shell connections&rdquo;, om te onderzoeken en te herstellen. &ldquo;We should have communicated this information earlier.&rdquo; Volgens RemoteToHome Consulting waren die verbindingen niet versleuteld, zodat ook een derde de routers had kunnen overnemen, <a href="https://www.security.nl/posting/964650/GL_iNet+opende+reverse+shell+op+routers+van+klanten+in+reactie+op+aanval" title="Security.NL: GL.iNet opende reverse shell op routers van klanten in reactie op aanval">meldt Security.NL</a>. Hoeveel apparaten geraakt zijn, onderzoekt GL.iNet nog. Eerst kwam de inbreker binnen, daarna de fabrikant. Geen van beiden belde aan.</p>]]></description>
-  </item>
-  <item>
-    <title>7 december · Op de radar: TeamCity (Misbruik gemeld, nu installeren)</title>
-    <link>https://crisus.nl/#teamcity</link>
-    <guid isPermaLink="false">crisus.nl:radar:teamcity:2026-12-07T10:53+01:00</guid>
-    <pubDate>Mon, 07 Dec 2026 10:53:00 +0100</pubDate>
-    <description><![CDATA[<p class="stand"><span class="pill orange">Misbruik gemeld</span> nu installeren</p>
-<p>Met een kritiek lek in TeamCity, de buildserver van JetBrains, doet een aanvaller zonder account zich voor als build agent, als hij de server kan bereiken. Zo onderschept hij builds, komt hij bij geheimen en past hij buildresultaten aan, <a href="https://www.security.nl/posting/964301/Kritiek+TeamCity-lek+laat+aanvaller+software+van+bedrijven+aanpassen" title="Security.NL: Kritiek TeamCity-lek laat aanvaller software van bedrijven aanpassen">meldt Security.NL</a>. De fix voor <a href="https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/" title="JetBrains: CVE-2026-136858">CVE-2026-136858</a> zit in 2026.1.7, 2026.2.3 en 2026.3. Wie niet meteen kan updaten, installeert vanaf versie 2021.2 een security patch plugin, zonder de server te herstarten. JetBrains raadt aan meteen te patchen. Het lek staat niet op de <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" title="CISA: Known Exploited Vulnerabilities Catalog">KEV-lijst</a>, al waarschuwde CISA dit jaar wel voor twee andere TeamCity-lekken. Update 7 december: watchTowr zag op de avond van 3 december de eerste pogingen om CVE-2026-136858 te misbruiken, een dag na de patch, <a href="https://www.security.nl/posting/964449/JetBrains+TeamCity-lek+dag+na+uitkomen+patch+misbruikt+bij+aanvallen" title="Security.NL: JetBrains TeamCity-lek dag na uitkomen patch misbruikt bij aanvallen">meldt Security.NL</a>. Of die pogingen lukten, is niet bekend. Een build agent zei dat hij een build agent was. TeamCity geloofde hem.</p>]]></description>
   </item>
   <item>
     <title>1 december 18:00 · phpAfterShell: de fix voor Cisco Expressway heeft nu een nummer en een maand.</title>
