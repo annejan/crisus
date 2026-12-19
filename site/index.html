@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="Crisus">
 <meta property="og:locale" content="nl_NL">
 <meta property="article:published_time" content="2026-11-13T23:30:00+01:00">
-<meta property="article:modified_time" content="2026-12-18T17:01:00+01:00">
+<meta property="article:modified_time" content="2026-12-19T20:00:00+01:00">
 <meta property="og:image" content="https://crisus.nl/og.png?v=9">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -45,7 +45,7 @@
   "image": {"@type": "ImageObject", "url": "https://crisus.nl/og.png", "width": 1200, "height": 630},
   "inLanguage": "nl",
   "datePublished": "2026-11-13T23:30:00+01:00",
-  "dateModified": "2026-12-18T17:01:00+01:00",
+  "dateModified": "2026-12-19T20:00:00+01:00",
   "coverageStartTime": "2026-11-13T23:30:00+01:00",
   "author": {"@type": "Person", "name": "Anne Jan Brouwer", "url": "https://annejan.com/"},
   "publisher": {"@type": "Person", "name": "Anne Jan Brouwer", "url": "https://annejan.com/"},
@@ -103,7 +103,7 @@
 </nav>
 
 <main id="inhoud" class="wrap">
-  <p class="kicker">Geen nieuwe crisus · <time datetime="2026-12-18T17:01:00+01:00">laatst bijgewerkt 18 december, 17:01</time><span id="controle" hidden> · laatste controle <time></time>, <span class="uitslag">niets nieuws</span></span></p>
+  <p class="kicker">Geen nieuwe crisus · <time datetime="2026-12-19T20:00:00+01:00">laatst bijgewerkt 19 december, 20:00</time><span id="controle" hidden> · laatste controle <time></time>, <span class="uitslag">niets nieuws</span></span></p>
   <h1>Geen nieuwe crisus. Wel een oorlog.</h1>
   <p class="lead">Op internet is er op dit moment geen nieuwe crisus. Wel is er een oorlog: Rusland voert die al sinds 2014 tegen Oekra&iuml;ne. Nederland is officieel niet in oorlog. Betrokken is het wel, en op zijn laatst sinds MH17. Daarom staat het crisusniveau op 3.</p>
   <p class="vandaag" id="vandaag" hidden></p>
@@ -160,11 +160,11 @@
   <h2 id="radar">Op de radar</h2>
   <!-- radarlijst: gemaakt door tools/radar.py, niet met de hand wijzigen -->
   <ul class="status radarlijst" aria-label="De radar in het kort">
+    <li><b><a href="#mitel" title="Naar Mitel MiCollab op de radar">Mitel MiCollab</a></b><span class="pill red">Wordt misbruikt</span><em>bijwerken naar 10.3 HF1, diensten afschermen · 19 december</em></li>
     <li><b><a href="#iis" title="Naar Microsoft IIS en Exchange op de radar">Microsoft IIS en Exchange</a></b><span class="pill red">Wordt misbruikt</span><em>updaten en herstarten; Exchange: mitigatie aan laten · 18 december</em></li>
     <li><b><a href="#cisco-asa" title="Naar Cisco ASA en FTD op de radar">Cisco ASA en FTD</a></b><span class="pill red">Wordt misbruikt</span><em>bijwerken volgens de Software Checker · 18 december</em></li>
     <li><b><a href="#barracuda" title="Naar Barracuda Email Security Gateway op de radar">Barracuda Email Security Gateway</a></b><span class="pill red">Wordt misbruikt</span><em>patch BNSF-40690 controleren, webinterface afschermen · 18 december</em></li>
     <li><b><a href="#drupal" title="Naar Drupal op de radar">Drupal</a></b><span class="pill red">Wordt misbruikt</span><em>bijwerken naar 10.6.24, 11.4.15, 11.5.1 of 12.0.1 · 18 december</em></li>
-    <li><b><a href="#sharepoint" title="Naar SharePoint op de radar">SharePoint</a></b><span class="pill red">Wordt misbruikt</span><em>juli-update installeren · 14 december</em></li>
     <li><b><a href="#firewalls" title="Naar Fortinet, F5 en Palo Alto op de radar">Fortinet, F5 en Palo Alto</a></b><span class="pill red">Wordt misbruikt</span><em>nu installeren · 11 december</em></li>
     <li><b><a href="#sonicwall" title="Naar SonicWall SMA 1000 op de radar">SonicWall SMA 1000</a></b><span class="pill orange">Misbruik gemeld</span><em>bijwerken naar 12.4.3-04052, beheerinterface en SSH afschermen · 18 december</em></li>
     <li><b><a href="#nep-ncsc" title="Naar Nep-NCSC-site op de radar">Nep-NCSC-site</a></b><span class="pill orange">Misbruik gemeld</span><em>ophangen, niets installeren, zelf de bank bellen · 18 december</em></li>
@@ -183,6 +183,11 @@
   </ul>
   <!-- /radarlijst -->
   <ul class="radar kaarten">
+    <li id="mitel" class="rood" data-herzien="2026-12-29">
+      <h3><a href="#mitel" title="Vaste link naar Mitel MiCollab op de radar">Mitel MiCollab</a> <time datetime="2026-12-19T20:00+01:00">19 december</time></h3>
+      <p class="stand"><span class="pill red">Wordt misbruikt</span> bijwerken naar 10.3 HF1, diensten afschermen</p>
+      <p>In MiCollab, de software van Mitel voor bellen, voicemail en vergaderen, en in MiVoice Business Solution Virtual Instance (MiVB SVI) worden lekken misbruikt. <a href="https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015" title="Mitel: Mitel Product Security Advisory MISA-2026-0015">Mitel</a> noemt in advies MISA-2026-0015 vijftien kwetsbaarheden en bevestigt misbruik van acht. Bij CVE-2026-146888 (CVSS 9.0) voert wie het nummer van een lopende vergadering kent zonder in te loggen commando&rsquo;s uit; met een ingebouwd serviceaccount (CVE-2026-146879) plant iedereen vergaderingen. Drie lekken in het voicemaildeel NuPoint laten een aanvaller zonder account commando&rsquo;s uitvoeren (CVE-2026-155119 tot en met CVE-2026-155121, CVSS 9.8 tot 10.0); misbruik daarvan is Mitel niet bekend. Het advies kwam op 2 december, de beschrijvingen en scores pas in versie 3.0 van 17 december. De fix zit in MiCollab 10.3 HF1 (10.3.0.105) en MiVB SVI R2.1.0.9-6. Wie niet meteen kan bijwerken, schermt de diensten af met het script uit KB000129466, al zet dat volgens Mitel functies uit. Het <a href="https://www.ncsc.nl/alerts/kwetsbaarheden-in-mitel-micollab-met-actief-misbruik" title="NCSC: Kwetsbaarheden in Mitel MiCollab met actief misbruik">NCSC</a> schat de kans op misbruik en de schade hoog. De vergaderserver had een vast wachtwoord. Nu heeft hij vaste gasten.</p>
+    </li>
     <li id="iis" class="rood" data-herzien="2026-12-25">
       <h3><a href="#iis" title="Vaste link naar Microsoft IIS en Exchange op de radar">Microsoft IIS en Exchange</a> <time datetime="2026-12-18T10:08+01:00">18 december</time></h3>
       <p class="stand"><span class="pill red">Wordt misbruikt</span> updaten en herstarten; Exchange: mitigatie aan laten</p>
@@ -202,11 +207,6 @@
       <h3><a href="#drupal" title="Vaste link naar Drupal op de radar">Drupal</a> <time datetime="2026-12-18T17:01+01:00">18 december</time></h3>
       <p class="stand"><span class="pill red">Wordt misbruikt</span> bijwerken naar 10.6.24, 11.4.15, 11.5.1 of 12.0.1</p>
       <p>Wie een Drupal-site met de JSON:API-module heeft, laat mogelijk afgeschermde gegevens zien aan iedereen die erom vraagt. De module controleert de toegang niet goed, en een aanvaller hoeft niet in te loggen. Drupal noemt <a href="https://www.cve.org/CVERecord?id=CVE-2026-154269" title="CVE-2026-154269: Drupal core - Critical - Information disclosure - SA-CORE-2026-020">CVE-2026-154269</a> &ldquo;Critical&rdquo; (advies SA-CORE-2026-020) en waarschuwt dat het lek al wordt misbruikt, <a href="https://www.security.nl/posting/966489/Drupal+waarschuwt+voor+actief+misbruik+van+kritiek+beveiligingslek" title="Security.NL: Drupal waarschuwt voor actief misbruik van kritiek beveiligingslek">meldt Security.NL</a>; CISA zette het op 17 december op de <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" title="CISA: Known Exploited Vulnerabilities Catalog">KEV-lijst</a>. Om welke gegevens het gaat, zegt Drupal niet. De fix zit in Drupal 11.4.15, 11.5.1 en 12.0.1. Ook Drupal 10 krijgt een update, 10.6.24, al wordt die versie niet meer ondersteund. Wie niet kan bijwerken, haalt de JSON:API-module tijdelijk weg; sites zonder die module zijn niet kwetsbaar. Ruim een miljoen websites draaien op Drupal. Een API doet wat erop staat: gegevens beschikbaar maken.</p>
-    </li>
-    <li id="sharepoint" class="rood" data-herzien="2026-12-21">
-      <h3><a href="#sharepoint" title="Vaste link naar SharePoint op de radar">SharePoint</a> <time datetime="2026-12-14T10:27+01:00">14 december</time></h3>
-      <p class="stand"><span class="pill red">Wordt misbruikt</span> juli-update installeren</p>
-      <p>Met een lek in SharePoint Server omzeilt een aanvaller de inlogcontrole: <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56164" title="Microsoft: CVE-2026-56164, Microsoft SharePoint Server Elevation of Privilege Vulnerability">CVE-2026-56164</a> (CVSS 5.3), gedicht in de beveiligingsupdate van 14 juli. De groep PLUME CASTLE gebruikte het al in mei, als zero-day, schrijft de <a href="https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework" title="Google Threat Intelligence Group: From Edge Appliances to Fileless Windows Residency, PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework">Google Threat Intelligence Group</a> op 10 december: &ldquo;PLUME CASTLE exploiting Microsoft SharePoint authentication bypass vulnerability CVE-2026-56164 as a zero-day in May 2026&rdquo;. Google noemt de groep een &ldquo;suspected People&rsquo;s Republic of China (PRC)-nexus cyber espionage cluster&rdquo;. Mandiant gaf de details aan Microsoft, en daarna volgde de patch. CISA zette het lek op 14 juli op de <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" title="CISA: Known Exploited Vulnerabilities Catalog">KEV-lijst</a>. Ook <a href="https://www.security.nl/posting/965391/SharePoint-lek+maanden+voor+verschijnen+van+patch+misbruikt+bij+aanvallen" title="Security.NL: SharePoint-lek maanden voor verschijnen van patch misbruikt bij aanvallen">Security.NL</a> meldt het. Wie de juli-update nog niet heeft, installeert die nu. Wie in mei of juni een SharePoint aan internet had hangen, gaat zoeken met de indicatoren van Google. De patch kwam in juli. De bezoekers waren er in mei al.</p>
     </li>
     <li id="firewalls" class="rood" data-herzien="2026-12-24">
       <h3><a href="#firewalls" title="Vaste link naar Fortinet, F5 en Palo Alto op de radar">Fortinet, F5 en Palo Alto</a> <time datetime="2026-12-11T11:34+01:00">11 december</time></h3>
