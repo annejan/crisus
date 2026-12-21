@@ -6,7 +6,15 @@
   <atom:link href="https://crisus.nl/feed.xml" rel="self" type="application/rss+xml"/>
   <description>De updates van crisus.nl: satire, maar de feiten kloppen.</description>
   <language>nl</language>
-  <lastBuildDate>Sat, 19 Dec 2026 20:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 15:07:00 +0100</lastBuildDate>
+  <item>
+    <title>21 december 15:07 · SSH2Shell bestaat niet.</title>
+    <link>https://crisus.nl/#u-20261221-1507</link>
+    <guid isPermaLink="true">https://crisus.nl/#u-20261221-1507</guid>
+    <pubDate>Mon, 21 Dec 2026 15:07:00 +0100</pubDate>
+    <description><![CDATA[<p><strong>SSH2Shell bestaat niet.</strong> De site <a href="https://ssh2shell.com/" title="ssh2shell.com: verklaring van de maker">ssh2shell.com</a> kondigde een lek in SSH aan met een CVSS van 10.0, &ldquo;pre-auth&rdquo;, in &ldquo;every version since 20xx&rdquo;, en telde af naar volledige onthulling op eerste kerstdag. Op 19 december is de site vervangen door een bekentenis: &ldquo;There is no bug. At least none that I am aware of.&rdquo; De maker wilde laten zien hoe moe iedereen is van lekken met een naam, een site en een logo, en stopte ermee toen mensen in paniek raakten. Er valt niets te patchen.</p>
+      <p>Het enige lek van deze week met een eigen website en zonder slachtoffers.</p>]]></description>
+  </item>
   <item>
     <title>19 december · Op de radar: Mitel MiCollab (Wordt misbruikt, bijwerken naar 10.3 HF1, diensten afschermen)</title>
     <link>https://crisus.nl/#mitel</link>
