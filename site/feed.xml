@@ -6,7 +6,15 @@
   <atom:link href="https://crisus.nl/feed.xml" rel="self" type="application/rss+xml"/>
   <description>De updates van crisus.nl: satire, maar de feiten kloppen.</description>
   <language>nl</language>
-  <lastBuildDate>Tue, 22 Dec 2026 10:23:00 +0100</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 11:35:00 +0100</lastBuildDate>
+  <item>
+    <title>22 december · Op de radar: NautaDutilh (Datalek, klanten: let op mail en telefoontjes die van het kantoor lijken te komen)</title>
+    <link>https://crisus.nl/#nautadutilh</link>
+    <guid isPermaLink="false">crisus.nl:radar:nautadutilh:2026-12-22T11:35+01:00</guid>
+    <pubDate>Tue, 22 Dec 2026 11:35:00 +0100</pubDate>
+    <description><![CDATA[<p class="stand"><span class="pill geel">Datalek</span> klanten: let op mail en telefoontjes die van het kantoor lijken te komen</p>
+<p>&ldquo;NautaDutilh heeft op 14 december een cyberincident vastgesteld&rdquo;, schrijft het advocatenkantoor <a href="https://www.nautadutilh.com/nl/" title="NautaDutilh: cyberincident">op zijn site</a>. &ldquo;Het incident vond plaats via een systeem van een externe leverancier&rdquo; en daardoor had een onbevoegde partij toegang tot &ldquo;een deel van onze Microsoft 365 omgeving&rdquo;. Volgens een brief aan klanten ging het om een cloudplatform voor scannen en mailen dat aan Microsoft 365 gekoppeld was. Daarlangs kwam de indringer bij mailboxen van een aantal medewerkers en bij klantgegevens, <a href="https://www.security.nl/posting/966880/Advocatenkantoor+NautaDutilh+meldt+inbraak+op+Microsoft+365-omgeving" title="Security.NL: Advocatenkantoor NautaDutilh meldt inbraak op Microsoft 365-omgeving">meldt Security.NL</a>. De omvang is nog niet bekend. Het kantoor meldde het bij de privacytoezichthouders in Nederland, Belgi&euml;, Luxemburg en het Verenigd Koninkrijk. Klanten moeten letten op onverwachte mail of telefoontjes die van het kantoor lijken te komen of naar eerdere correspondentie verwijzen. Het verschoningsrecht geldt voor de advocaat. De scanner had er nooit van gehoord.</p>]]></description>
+  </item>
   <item>
     <title>22 december · Op de radar: PHP (Fix beschikbaar, bijwerken naar 8.2.37, 8.3.38, 8.4.29, 8.5.14 of 8.6.1, of naar het pakket van de distributie)</title>
     <link>https://crisus.nl/#php</link>
@@ -173,14 +181,6 @@
     <pubDate>Wed, 16 Dec 2026 11:39:00 +0100</pubDate>
     <description><![CDATA[<p class="stand"><span class="pill orange">Misbruik gemeld</span> updater blokkeren, wachtwoorden wijzigen</p>
 <p>Aanvallers braken in op de omgeving die updates verspreidt voor SerDia, de diagnosesoftware van motorfabrikant Deutz, en stuurden besmette updates rond die inloggegevens stelen, <a href="https://www.security.nl/posting/965922/Honderden+organisaties+via+malafide+SerDia-updates+besmet+met+malware" title="Security.NL: Honderden organisaties via malafide SerDia-updates besmet met malware">meldt Security.NL</a>. Het begon op 2 december om 20.00 uur Nederlandse tijd en ging vanaf 3 december breed, schrijft <a href="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/" title="Microsoft: Agentic offensive framework used in software supply chain attack affecting hundreds">Microsoft</a> op 14 december: &ldquo;In total, the attack impacted over a thousand devices across hundreds of enterprises.&rdquo; <a href="https://fieldeffect.com/blog/credential-stealing-vbs-malware-deutz" title="Field Effect: Credential-stealing VBS malware references DEUTZ">Field Effect</a> meldde de aanval volgens Microsoft als eerste. Microsoft raadt aan besmette systemen te isoleren, wachtwoorden vanaf een schoon systeem te vervangen en de updater te blokkeren: &ldquo;Block or disable the affected updater until the vendor publishes verified recovery guidance&rdquo;. Een CVE-nummer is er niet. De software leest motoren uit. De update las de rest uit.</p>]]></description>
-  </item>
-  <item>
-    <title>16 december · Op de radar: MediaTek-wifi (Fix nog niet overal, firmware van de fabrikant bijwerken)</title>
-    <link>https://crisus.nl/#mediatek</link>
-    <guid isPermaLink="false">crisus.nl:radar:mediatek:2026-12-16T11:39+01:00</guid>
-    <pubDate>Wed, 16 Dec 2026 11:39:00 +0100</pubDate>
-    <description><![CDATA[<p class="stand"><span class="pill orange">Fix nog niet overal</span> firmware van de fabrikant bijwerken</p>
-<p>Met een fout in de wifi-drivers van MediaTek neemt een aanvaller binnen wifi-bereik een router over, zonder wachtwoord: een buffer overflow bij het weer in elkaar zetten van 802.11-fragmenten (CVE-2026-79062). &ldquo;Successful exploitation can lead to remote code execution with root privileges&rdquo;, schrijft <a href="https://kb.cert.org/vuls/id/171529" title="CERT/CC: VU#171529, MediaTek WiFi AP driver heap buffer overflow in 802.11 fragment reassembly">CERT/CC</a> op 15 december. Het <a href="https://www.mediatek.com/product-security-bulletin/december-2026" title="MediaTek: December 2026 Product Security Bulletin">bulletin van MediaTek</a> noemt het lek &ldquo;High&rdquo; en somt tien chipsets op, van MT7613 tot MT7996. Die zitten in routers van allerlei fabrikanten, <a href="https://www.security.nl/posting/966002/Wifi-routers+met+MediaTek-chip+kwetsbaar+voor+wifi-aanval" title="Security.NL: Wifi-routers met MediaTek-chip kwetsbaar voor wifi-aanval">meldt Security.NL</a>. Fabrikanten kregen de patch volgens MediaTek minstens twee maanden voor het bulletin. Keenetic heeft de fix sinds 5 november in KeeneticOS 5.2; ASUS staat bij CERT/CC als geraakt en TP-Link als onbekend. WPS uitzetten lost het lek niet op, maar haalt volgens CERT/CC wel &eacute;&eacute;n bekende aanvalsroute weg. Misbruik kent MediaTek niet. De aanvaller moet wel in de buurt zijn. Kijk gerust even uit het raam.</p>]]></description>
   </item>
   <item>
     <title>11 december · Op de radar: Fortinet, F5 en Palo Alto (Wordt misbruikt, nu installeren)</title>
