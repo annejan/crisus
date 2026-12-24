@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="Crisus">
 <meta property="og:locale" content="nl_NL">
 <meta property="article:published_time" content="2026-11-13T23:30:00+01:00">
-<meta property="article:modified_time" content="2026-12-24T12:13:00+01:00">
+<meta property="article:modified_time" content="2026-12-24T16:16:00+01:00">
 <meta property="og:image" content="https://crisus.nl/og.png?v=9">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -45,7 +45,7 @@
   "image": {"@type": "ImageObject", "url": "https://crisus.nl/og.png", "width": 1200, "height": 630},
   "inLanguage": "nl",
   "datePublished": "2026-11-13T23:30:00+01:00",
-  "dateModified": "2026-12-24T12:13:00+01:00",
+  "dateModified": "2026-12-24T16:16:00+01:00",
   "coverageStartTime": "2026-11-13T23:30:00+01:00",
   "author": {"@type": "Person", "name": "Anne Jan Brouwer", "url": "https://annejan.com/"},
   "publisher": {"@type": "Person", "name": "Anne Jan Brouwer", "url": "https://annejan.com/"},
@@ -104,7 +104,7 @@
 </nav>
 
 <main id="inhoud" class="wrap">
-  <p class="kicker">Geen nieuwe crisus · <time datetime="2026-12-24T12:13:00+01:00">laatst bijgewerkt 24 december, 12:13</time><span id="controle" hidden> · laatste controle <time></time>, <span class="uitslag">niets nieuws</span></span></p>
+  <p class="kicker">Geen nieuwe crisus · <time datetime="2026-12-24T16:16:00+01:00">laatst bijgewerkt 24 december, 16:16</time><span id="controle" hidden> · laatste controle <time></time>, <span class="uitslag">niets nieuws</span></span></p>
   <h1>Geen nieuwe crisus. Wel een oorlog.</h1>
   <p class="lead">Op internet is er op dit moment geen nieuwe crisus. Wel is er een oorlog: Rusland voert die al sinds 2014 tegen Oekra&iuml;ne. Nederland is officieel niet in oorlog. Betrokken is het wel, en op zijn laatst sinds MH17. Daarom staat het crisusniveau op 3.</p>
   <p class="vandaag" id="vandaag" hidden></p>
@@ -172,8 +172,8 @@
     <li><b><a href="#cisco-asa" title="Naar Cisco ASA en FTD op de radar">Cisco ASA en FTD</a></b><span class="pill red">Wordt misbruikt</span><em>bijwerken volgens de Software Checker · 18 december</em></li>
     <li><b><a href="#barracuda" title="Naar Barracuda Email Security Gateway op de radar">Barracuda Email Security Gateway</a></b><span class="pill red">Wordt misbruikt</span><em>patch BNSF-40690 controleren, webinterface afschermen · 18 december</em></li>
     <li><b><a href="#drupal" title="Naar Drupal op de radar">Drupal</a></b><span class="pill red">Wordt misbruikt</span><em>bijwerken naar 10.6.24, 11.4.15, 11.5.1 of 12.0.1 · 18 december</em></li>
+    <li><b><a href="#quickfetch" title="Naar QuickFetch-skimmers op de radar">QuickFetch-skimmers</a></b><span class="pill orange">Misbruik gemeld</span><em>daar betaald? afschriften nalopen; webwinkels: scripts van leveranciers controleren · 24 december</em></li>
     <li><b><a href="#sonicwall" title="Naar SonicWall SMA 1000 op de radar">SonicWall SMA 1000</a></b><span class="pill orange">Misbruik gemeld</span><em>bijwerken naar 12.4.3-04052, beheerinterface en SSH afschermen · 18 december</em></li>
-    <li><b><a href="#nep-ncsc" title="Naar Nep-NCSC-site op de radar">Nep-NCSC-site</a></b><span class="pill orange">Misbruik gemeld</span><em>ophangen, niets installeren, zelf de bank bellen · 18 december</em></li>
     <li><b><a href="#ivanti-itsm" title="Naar Ivanti ITSM-cloud op de radar">Ivanti ITSM-cloud</a></b><span class="pill orange">Nog geen fix</span><em>klanten: sleutels, tokens en wachtwoorden van alle koppelingen vervangen · 24 december</em></li>
     <li><b><a href="#samba" title="Naar Samba op de radar">Samba</a></b><span class="pill orange">Fix nog niet overal</span><em>bijwerken naar 4.25.4, 4.24.11 of 4.23.15, of naar het pakket van de distributie · 18 december</em></li>
     <li><b><a href="#dirtywrap" title="Naar Linux kTLS (Dirty Wrap) op de radar">Linux kTLS (Dirty Wrap)</a></b><span class="pill orange">Fix nog niet overal</span><em>kernel bijwerken, tot die tijd de tls-module blokkeren · 17 december</em></li>
@@ -227,15 +227,15 @@
       <p class="stand"><span class="pill red">Wordt misbruikt</span> bijwerken naar 10.6.24, 11.4.15, 11.5.1 of 12.0.1</p>
       <p>Wie een Drupal-site met de JSON:API-module heeft, laat mogelijk afgeschermde gegevens zien aan iedereen die erom vraagt. De module controleert de toegang niet goed, en een aanvaller hoeft niet in te loggen. Drupal noemt <a href="https://www.cve.org/CVERecord?id=CVE-2026-154269" title="CVE-2026-154269: Drupal core - Critical - Information disclosure - SA-CORE-2026-020">CVE-2026-154269</a> &ldquo;Critical&rdquo; (advies SA-CORE-2026-020) en waarschuwt dat het lek al wordt misbruikt, <a href="https://www.security.nl/posting/966489/Drupal+waarschuwt+voor+actief+misbruik+van+kritiek+beveiligingslek" title="Security.NL: Drupal waarschuwt voor actief misbruik van kritiek beveiligingslek">meldt Security.NL</a>; CISA zette het op 17 december op de <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" title="CISA: Known Exploited Vulnerabilities Catalog">KEV-lijst</a>. Om welke gegevens het gaat, zegt Drupal niet. De fix zit in Drupal 11.4.15, 11.5.1 en 12.0.1. Ook Drupal 10 krijgt een update, 10.6.24, al wordt die versie niet meer ondersteund. Wie niet kan bijwerken, haalt de JSON:API-module tijdelijk weg; sites zonder die module zijn niet kwetsbaar. Ruim een miljoen websites draaien op Drupal. Een API doet wat erop staat: gegevens beschikbaar maken.</p>
     </li>
+    <li id="quickfetch" data-herzien="2026-12-31">
+      <h3><a href="#quickfetch" title="Vaste link naar QuickFetch-skimmers op de radar">QuickFetch-skimmers</a> <time datetime="2026-12-24T16:16+01:00">24 december</time></h3>
+      <p class="stand"><span class="pill orange">Misbruik gemeld</span> daar betaald? afschriften nalopen; webwinkels: scripts van leveranciers controleren</p>
+      <p>Een groep die Sansec QuickFetch noemt, steelt betaalkaarten op de afrekenpagina&rsquo;s van grote webwinkels door &eacute;&eacute;n regel toe te voegen aan een script van een leverancier. Op 22 december vond <a href="https://sansec.io/research/quickfetch-supply-chain-attacks" title="Sansec: QuickFetch supply chain attacks hit DigiCert and Barnes &amp; Noble">Sansec</a> zo&rsquo;n skimmer in het winkelmandje van DigiCert, dat de certificaten voor https verkoopt; hij kwam binnen via de vertaaldienst OneLink. Een dag eerder waren twee scripts aangepast die op de site van Barnes &amp; Noble draaien. Eerdere doelwitten volgens Sansec: Fandango, Gap, Lowe&rsquo;s, Spectrum en de toegankelijkheidswidget UserWay, die veel andere sites laden. De groep is sinds juni actief, begon bij 72 kleine winkels op PrestaShop en OpenCart, &ldquo;many in Italy and France&rdquo;, en gebruikt steeds dezelfde RSA-sleutel. De skimmer leest kaartnummer, vervaldatum, CVV, naam en adres en verstuurt ze via WebRTC, de browsertechniek voor videobellen. Daardoor zien hulpmiddelen die alleen webverzoeken volgen niets, en een Content Security Policy houdt het ook niet tegen: &ldquo;its connect-src rule doesn&rsquo;t block WebRTC&rdquo;. Fandango meldde klanten eerder dat hun kaartgegevens tussen 8 en 11 oktober gelekt kunnen zijn. Het slotje in de adresbalk kwam van de winkel waar de skimmer stond.</p>
+    </li>
     <li id="sonicwall" data-herzien="2026-12-25">
       <h3><a href="#sonicwall" title="Vaste link naar SonicWall SMA 1000 op de radar">SonicWall SMA 1000</a> <time datetime="2026-12-18T17:01+01:00">18 december</time></h3>
       <p class="stand"><span class="pill orange">Misbruik gemeld</span> bijwerken naar 12.4.3-04052, beheerinterface en SSH afschermen</p>
       <p>Wie de beheerinterface van een SonicWall SMA 1000 kan bereiken, leest zonder in te loggen de configuratie uit en past beveiligingsinstellingen aan. Staat SSH ook open, dan kan de aanvaller het besturingssysteem overnemen, schrijft <a href="https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024" title="SonicWall: SMA 1000 Series Management API Authentication Bypass Vulnerability (SNWLID-2026-0024)">SonicWall</a> over CVE-2026-152654 (CVSS 9.8). SonicWall &ldquo;has been made aware of suspected exploitation attempts&rdquo;, maar misbruik bij klanten &ldquo;remains unconfirmed&rdquo;. Het gaat om de modellen 6210, 7210 en 8200v met firmware 12.4.x; 12.5 is niet geraakt, en de SMA 100 en de SSL-vpn van SonicWall-firewalls ook niet. Volgens het <a href="https://www.ncsc.nl/alerts/kwetsbaarheid-in-sonicwall-sma-1000-series-met-risico-op-misbruik" title="NCSC: Kwetsbaarheid in SonicWall SMA 1000 Series met risico op misbruik">NCSC</a>, dat kans en schade allebei &ldquo;hoog&rdquo; noemt, zit de fix in 12.4.3-04052. Tot die tijd: de beheerinterface (poort 8443) en SSH alleen vanaf vertrouwde netwerken, en dat op een firewall ervoor regelen, &ldquo;because the vulnerability allows an attacker to change them&rdquo;. Ook <a href="https://www.security.nl/posting/966475/Kritiek+lek+in+SonicWall+SMA1000-gateways+mogelijk+misbruikt+bij+aanvallen" title="Security.NL: Kritiek lek in SonicWall SMA1000-gateways mogelijk misbruikt bij aanvallen">Security.NL</a> meldt het. De deur naar binnen had zelf geen slot op de meterkast.</p>
-    </li>
-    <li id="nep-ncsc" data-herzien="2026-12-24">
-      <h3><a href="#nep-ncsc" title="Vaste link naar de nep-NCSC-site op de radar">Nep-NCSC-site</a> <time datetime="2026-12-18T12:37+01:00">18 december</time></h3>
-      <p class="stand"><span class="pill orange">Misbruik gemeld</span> ophangen, niets installeren, zelf de bank bellen</p>
-      <p>Oplichters bellen als bankmedewerker en zeggen dat iemand de rekening van het slachtoffer heeft misbruikt in een Carrefour in Brussel. Daarna sturen ze het slachtoffer naar een site die &ldquo;sterk lijkt op die van het Nationaal Cyber Security Centrum (NCSC)&rdquo;, waarschuwt de <a href="https://www.fraudehelpdesk.nl/alert/nepbankmedewerker-verwijst-naar-valse-ncsc-website/" title="Fraudehelpdesk: Nepbankmedewerker verwijst naar valse NCSC-website">Fraudehelpdesk</a>. Daar moet het slachtoffer een app installeren, &ldquo;als zogenaamd veiligheidsprotocol voor de mobiele telefoon&rdquo;. &ldquo;Het is niet bekend wat de app precies doet.&rdquo; Het doel kan toegang tot gegevens of de bankrekening zijn, of schadelijke software. Een paar weken geleden waarschuwde de Belgische overheid al voor een vergelijkbare truc met een app voor NFC-relayfraude, <a href="https://www.security.nl/posting/966156/%27Fraudeurs+verspreiden+app+via+nagemaakte+NCSC-website%27" title="Security.NL: 'Fraudeurs verspreiden app via nagemaakte NCSC-website'">meldt Security.NL</a>. Het advies van de Fraudehelpdesk: &ldquo;Verbreek dan direct de verbinding. Bezoek de website niet en installeer niets.&rdquo; Bel zelf de bank als u twijfelt. Update 18 december: het <a href="https://www.ncsc.nl/nieuws/waarschuwing-oplichters-gebruiken-nagemaakte-ncsc-website" title="NCSC: Waarschuwing: Oplichters gebruiken nagemaakte NCSC-website">NCSC</a> waarschuwt nu zelf en heeft aangifte gedaan: &ldquo;Het NCSC en banken vragen je nooit telefonisch om een app te installeren via een website.&rdquo; Een veiligheidsprotocol installeren omdat iemand in Brussel boodschappen deed.</p>
     </li>
     <li id="ivanti-itsm" data-herzien="2026-12-31">
       <h3><a href="#ivanti-itsm" title="Vaste link naar Ivanti ITSM-cloud op de radar">Ivanti ITSM-cloud</a> <time datetime="2026-12-24T12:13+01:00">24 december</time></h3>
