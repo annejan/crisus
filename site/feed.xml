@@ -6,7 +6,15 @@
   <atom:link href="https://crisus.nl/feed.xml" rel="self" type="application/rss+xml"/>
   <description>De updates van crisus.nl: satire, maar de feiten kloppen.</description>
   <language>nl</language>
-  <lastBuildDate>Wed, 30 Dec 2026 14:21:00 +0100</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 14:27:00 +0100</lastBuildDate>
+  <item>
+    <title>30 december · Op de radar: glibc: root zonder wachtwoord (Fix beschikbaar, glibc bijwerken via uw distributie)</title>
+    <link>https://crisus.nl/#glibc</link>
+    <guid isPermaLink="false">crisus.nl:radar:glibc:2026-12-30T14:27+01:00</guid>
+    <pubDate>Wed, 30 Dec 2026 14:27:00 +0100</pubDate>
+    <description><![CDATA[<p class="stand"><span class="pill geel">Fix beschikbaar</span> glibc bijwerken via uw distributie</p>
+<p>In glibc, de C-bibliotheek onder bijna elke Linux-distributie, zit een fout waarmee elke lokale gebruiker root wordt (CVE-2026-136270). Via de omgevingsvariabele <code>OUTPUT_CHARSET</code> kiest een gebruiker de tekenset van de foutmeldingen van programma&rsquo;s als <code>su</code>; met UTF-7 loopt zo&rsquo;n melding door in geheugen dat de gebruiker zelf vulde. De variabele werd sinds 1999 niet gecontroleerd, schrijven de onderzoekers van <a href="https://wakefield.co/research/glibc-local-privilege-escalation" title="Wakefield: A 26-year-old glibc bug gives you root without a password">Wakefield</a>, die root kregen op Debian, Ubuntu, RHEL, Fedora, Amazon Linux en Arch: &ldquo;Most systems are still vulnerable.&rdquo; Er moeten vertalingen ge&iuml;nstalleerd zijn; Alpine, de server- en cloudimages van Ubuntu zonder taalpakket en de meeste containerimages zijn daarom niet geraakt. De fix is van 8 december. <a href="https://security-tracker.debian.org/tracker/CVE-2026-136270" title="Debian: CVE-2026-136270">Debian</a> heeft hem in 2.41-12+deb13u6 (trixie, DSA-6693-1) en 2.36-9+deb12u15 (bookworm, DLA-4975-1), <a href="https://ubuntu.com/security/CVE-2026-136270" title="Ubuntu: CVE-2026-136270">Ubuntu</a> in USN-9730-1 voor 22.04, 24.04, 26.04 en 26.10. Zesentwintig jaar lang vroeg su om een wachtwoord. Het was niet verplicht.</p>]]></description>
+  </item>
   <item>
     <title>30 december · Op de radar: SonicWall SMA1000 (Wordt misbruikt, hotfix installeren, beheerinterface niet aan internet)</title>
     <link>https://crisus.nl/#sonicwall-sma</link>
@@ -150,14 +158,6 @@
     <pubDate>Thu, 24 Dec 2026 12:13:00 +0100</pubDate>
     <description><![CDATA[<p class="stand"><span class="pill geel">Datalek</span> inwoners: let op misbruik van uw gegevens, een nieuw BSN is niet nodig</p>
 <p>Door &ldquo;een fout bij het aanpassen van een digitaal systeem&rdquo; konden anderen een maand lang namen, geslacht, geboortedata en burgerservicenummers van circa 3.600 inwoners van Oldenzaal zien, schrijft <a href="https://www.oldenzaal.nl/gemeente-oldenzaal-waarschuwt-inwoners-na-datalek" title="Gemeente Oldenzaal: Gemeente Oldenzaal waarschuwt inwoners na datalek">de gemeente</a>. Het gaat om mensen die in het voorjaar van 2024 in de wijk Glinde-Hooiland stonden ingeschreven. De gemeente hoorde het op 20 december, zette de toegang een dag later dicht en meldde het lek bij de Autoriteit Persoonsgegevens. &ldquo;We hebben op dit moment geen aanwijzingen dat iemand de gegevens heeft misbruikt&rdquo;, maar &ldquo;we kunnen dit helaas niet helemaal uitsluiten&rdquo;, <a href="https://www.security.nl/posting/967315/Datalek+Oldenzaal+raakt+burgerservicenummers+duizenden+inwoners" title="Security.NL: Datalek Oldenzaal raakt burgerservicenummers duizenden inwoners">meldt Security.NL</a>. Een nieuw BSN aanvragen hoeft niet. &ldquo;Wel is het belangrijk dat u alert blijft op mogelijk misbruik van uw persoonsgegevens.&rdquo; Wie geraakt is, krijgt een brief; door de kerstdrukte kan die later komen. Het systeem werd aangepast. Het deelde daarna wat ruimer.</p>]]></description>
-  </item>
-  <item>
-    <title>23 december · Op de radar: W3C en de HTML-checker (Wordt misbruikt, W3C-wachtwoord wijzigen; eigen checker bijwerken naar 26.12.22)</title>
-    <link>https://crisus.nl/#w3c</link>
-    <guid isPermaLink="false">crisus.nl:radar:w3c:2026-12-23T13:06+01:00</guid>
-    <pubDate>Wed, 23 Dec 2026 13:06:00 +0100</pubDate>
-    <description><![CDATA[<p class="stand"><span class="pill red">Wordt misbruikt</span> W3C-wachtwoord wijzigen; eigen checker bijwerken naar 26.12.22</p>
-<p>Bij het W3C, dat de standaarden van het web beheert, is ingebroken via de eigen HTML-validator. &ldquo;The attacker got in through a vulnerability in one of our public web services, the Nu HTML Checker&rdquo;, schrijft <a href="https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/" title="W3C: Security incident of 19-20 December 2026">het W3C</a>. Op 19 december voerde de aanvaller er commando&rsquo;s mee uit en in de 32 uur daarna ging die met gevonden SSH-sleutels en wachtwoorden verder het netwerk in. Gekopieerd of ingezien zijn de wachtwoordhashes van alle W3C-accounts, interne databases met gegevens van leden en deelnemers, mailboxen van medewerkers en bestuur, interne documenten en broncode. De aanvaller zocht in de mail naar betalingen, bankzaken en crypto, &ldquo;which suggests a financial motive&rdquo;. Aan specificaties en gepubliceerde documenten is volgens het W3C niets veranderd. Alle wachtwoorden zijn gereset; wie het ook elders gebruikte, moet het daar wijzigen, en wie een betaalverzoek van het W3C krijgt, belt eerst. De validators staan uit, staat op de <a href="https://status.w3.org/" title="W3C Status: System intrusion">statuspagina</a>. Wie de checker zelf als webdienst draait, heeft hetzelfde lek: volgens <a href="https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr" title="Nu HTML Checker: Remote code execution in the checker service through request-supplied schemas (GHSA-h42g-x9f9-rgvr)">het advies</a> (CVSS 9.8, nog geen CVE) kan een verzoek zonder in te loggen commando&rsquo;s uitvoeren. De fix zit in versie 26.12.22; de commandoregelversie is niet geraakt. De validator keurde alles, behalve zichzelf.</p>]]></description>
   </item>
   <item>
     <title>21 december 15:07 · SSH2Shell bestaat niet.</title>
